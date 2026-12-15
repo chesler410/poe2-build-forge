@@ -12,11 +12,11 @@
     "class_number": 3
   },
   "Duelist1": {
-    "name": "[DNT-UNUSED] Giller",
+    "name": "Master at Arms",
     "class_number": 1
   },
   "Duelist2": {
-    "name": "[DNT-UNUSED] Filleter",
+    "name": "Knight",
     "class_number": 2
   },
   "Duelist3": {
@@ -84,11 +84,11 @@
     "class_number": 3
   },
   "Shadow1": {
-    "name": "[DNT-UNUSED] Ice Fisher",
+    "name": "Assassin",
     "class_number": 1
   },
   "Shadow2": {
-    "name": "[DNT-UNUSED] Longliner",
+    "name": "Infiltrator",
     "class_number": 2
   },
   "Shadow3": {

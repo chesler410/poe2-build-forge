@@ -2,64 +2,64 @@
   {
     "filename": "ascendancies.json",
     "source_url": "https://raw.githubusercontent.com/repoe-fork/poe2/master/data/ascendancies.json",
-    "fetched_at": "2026-07-12T12:43:23.925Z",
-    "size_bytes": 17172354,
-    "sha256": "5406e6bdfdc73eea6b2a5d4efbe5af68f32efbc2a2728506facda59130fc0f0b"
+    "fetched_at": "2026-12-15T00:29:33.032Z",
+    "size_bytes": 7438663,
+    "sha256": "cce5479e6edc635b36a064e481600f225f32d99a051b315773f1e45a933f506c"
   },
   {
     "filename": "base_items.json",
     "source_url": "https://raw.githubusercontent.com/repoe-fork/poe2/master/data/base_items.json",
-    "fetched_at": "2026-07-12T12:43:23.960Z",
-    "size_bytes": 7842214,
-    "sha256": "acb63728684a57d61e99ac2e919833fcf3199e9ca185770d57a0df568e60266c"
+    "fetched_at": "2026-12-15T00:29:33.063Z",
+    "size_bytes": 8855847,
+    "sha256": "8116f0177c49cf6bf657fc416bdabb3bba43ee2e34efdacf546ef2e247012475"
   },
   {
     "filename": "characters.json",
     "source_url": "https://raw.githubusercontent.com/repoe-fork/poe2/master/data/characters.json",
-    "fetched_at": "2026-07-12T12:43:23.958Z",
-    "size_bytes": 7233,
-    "sha256": "a10fc5bc7b3da0a5644ad5a1ca76b4189065977aec3fdc202617392d0ad8cc3f"
+    "fetched_at": "2026-12-15T00:29:33.062Z",
+    "size_bytes": 6985,
+    "sha256": "2a568112b0f5b0ba341afd97a135820b5dd5b570dfcfcbf94a2561d09c56a221"
   },
   {
     "filename": "gems.lua",
     "source_url": "https://raw.githubusercontent.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/dev/src/Data/Gems.lua",
-    "fetched_at": "2026-07-12T12:43:23.965Z",
-    "size_bytes": 513395,
-    "sha256": "1ccea00a77c66dded39ee6c5d477d705c0e2602348d752982d075ac56136ffe1"
+    "fetched_at": "2026-12-15T00:29:33.066Z",
+    "size_bytes": 685089,
+    "sha256": "d9c7d090de75bb19af9b77a2aaf2ad89e5de6c36653a6e8fac894710013b702b"
   },
   {
     "filename": "item_classes.json",
     "source_url": "https://raw.githubusercontent.com/repoe-fork/poe2/master/data/item_classes.json",
-    "fetched_at": "2026-07-12T12:43:23.961Z",
-    "size_bytes": 15850,
-    "sha256": "eec6f2a4c3b53a26f6979a26e57c9ab7644f26b914e57c4d3a9f9768a1aed723"
+    "fetched_at": "2026-12-15T00:29:33.064Z",
+    "size_bytes": 16808,
+    "sha256": "6c7e99d0ea3888d9bb33a13d9ace5f98d5c06873aa71989544a7d1fda260e872"
   },
   {
     "filename": "passives_default.json",
     "source_url": "https://raw.githubusercontent.com/repoe-fork/poe2/master/data/passive_skill_trees/Default.json",
-    "fetched_at": "2026-07-12T12:43:23.964Z",
-    "size_bytes": 4797052,
-    "sha256": "fe8cf8ffd50af8f15119abdb73212bf4068cb377eecd23c4c4b4feee294d37fb"
+    "fetched_at": "2026-12-15T00:29:33.066Z",
+    "size_bytes": 5110514,
+    "sha256": "d868911b7d01f84a6c4ba812d388aebe75e86c93cfbabc79091eebe7d97801bb"
   },
   {
     "filename": "skill_gems.json",
     "source_url": "https://raw.githubusercontent.com/repoe-fork/poe2/master/data/skill_gems.json",
-    "fetched_at": "2026-07-12T12:43:23.959Z",
-    "size_bytes": 1357516,
-    "sha256": "c38a0b64a137490af32b855bc8e35c1afe0f03ed3a076b85127d0ea4d3ed3e80"
+    "fetched_at": "2026-12-15T00:29:33.062Z",
+    "size_bytes": 1748810,
+    "sha256": "34b7419b3d46008d2f8b06f08adc1013f6afe946faf75482fba044f1a8720545"
   },
   {
     "filename": "tree.json",
     "source_url": "https://raw.githubusercontent.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/dev/src/TreeData/0_5/tree.json",
-    "fetched_at": "2026-07-12T12:43:23.963Z",
-    "size_bytes": 1910409,
-    "sha256": "f737d85016b834fcf56c961fd5fd93e1add172f01600fbf6d0f4f0a95e5af848"
+    "fetched_at": "2026-12-15T00:29:33.065Z",
+    "size_bytes": 2209552,
+    "sha256": "90b866d0f76aff2c215da0384eb8c46f7cc2fd37c3663fea1e8b161c167a2a35"
   },
   {
     "filename": "uniques.json",
     "source_url": "https://raw.githubusercontent.com/repoe-fork/poe2/master/data/uniques.json",
-    "fetched_at": "2026-07-12T12:43:23.962Z",
-    "size_bytes": 171109,
-    "sha256": "5c303e991763d4f89c7e41306561c1eb02bb55d79ebe0c26f43520906f9c059b"
+    "fetched_at": "2026-12-15T00:29:33.064Z",
+    "size_bytes": 197402,
+    "sha256": "145b7fc17e0c4a9615a31a9a236ed00755f635d03cd4b5d75fe37c14b2ff21c2"
   }
 ]
