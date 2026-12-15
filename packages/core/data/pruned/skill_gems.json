@@ -11,8 +11,20 @@
     "name": "Ancestral Cry",
     "gemType": "active"
   },
+  "Metadata/Items/Gem/SkillGemAnchorDrop": {
+    "name": "Anchor Drop",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gem/SkillGemArcaneParry": {
+    "name": "Arcane Parry",
+    "gemType": "active"
+  },
   "Metadata/Items/Gem/SkillGemArchmage": {
     "name": "Archmage",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gem/SkillGemArcticCyclone": {
+    "name": "Arctic Cyclone",
     "gemType": "active"
   },
   "Metadata/Items/Gem/SkillGemArmourPiercingRounds": {
@@ -35,8 +47,12 @@
     "name": "Blood Boil",
     "gemType": "active"
   },
+  "Metadata/Items/Gem/SkillGemAscendancyCadigansMasterwork": {
+    "name": "Cadigan's Masterwork",
+    "gemType": "active"
+  },
   "Metadata/Items/Gem/SkillGemAscendancyCommandFireDjinnFlameRunes": {
-    "name": "Ruzhan's Trap",
+    "name": "Ruzhan's Gambit",
     "gemType": "active"
   },
   "Metadata/Items/Gem/SkillGemAscendancyCommandFireDjinnMassFusillade": {
@@ -48,11 +64,23 @@
     "gemType": "active"
   },
   "Metadata/Items/Gem/SkillGemAscendancyCommandSandDaggerSlam": {
-    "name": "Kelari's Judgment",
+    "name": "Kelari's Judgement",
     "gemType": "active"
   },
   "Metadata/Items/Gem/SkillGemAscendancyCommandSandExplodeTeleport": {
     "name": "Kelari's Deception",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gem/SkillGemAscendancyCommandSquireLeapSlam": {
+    "name": "Rapid Reposition",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gem/SkillGemAscendancyCommandSquireShieldWall": {
+    "name": "Bolstered Bulwark",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gem/SkillGemAscendancyCommandSquireWarcry": {
+    "name": "Fervent Cry",
     "gemType": "active"
   },
   "Metadata/Items/Gem/SkillGemAscendancyCommandWaterDjinnESRecharge": {
@@ -69,6 +97,18 @@
   },
   "Metadata/Items/Gem/SkillGemAscendancyCorpseBeetles": {
     "name": "Kelari's Malediction",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gem/SkillGemAscendancyCovenantOfBeidat": {
+    "name": "Covenant of Beidat",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gem/SkillGemAscendancyCovenantOfGhorr": {
+    "name": "Covenant of Ghorr",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gem/SkillGemAscendancyCovenantOfKtash": {
+    "name": "Covenant of K'Tash",
     "gemType": "active"
   },
   "Metadata/Items/Gem/SkillGemAscendancyDemonForm": {
@@ -111,6 +151,10 @@
     "name": "Hollow Resonance",
     "gemType": "active"
   },
+  "Metadata/Items/Gem/SkillGemAscendancyImbuedAttacks": {
+    "name": "[DNT] Imbued Attacks",
+    "gemType": "active"
+  },
   "Metadata/Items/Gem/SkillGemAscendancyInevitableAgony": {
     "name": "Inevitable Agony",
     "gemType": "active"
@@ -121,6 +165,10 @@
   },
   "Metadata/Items/Gem/SkillGemAscendancyIntoTheBreach": {
     "name": "Into the Breach",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gem/SkillGemAscendancyLeylines": {
+    "name": "Leylines",
     "gemType": "active"
   },
   "Metadata/Items/Gem/SkillGemAscendancyLifeRemnants": {
@@ -140,15 +188,15 @@
     "gemType": "spirit"
   },
   "Metadata/Items/Gem/SkillGemAscendancyMetaRangedAttackOnFreeze": {
-    "name": "[DNT] Meta Ranged Attack on Freeze",
+    "name": "[DNT-UNUSED] Meta Ranged Attack on Freeze",
     "gemType": "spirit"
   },
   "Metadata/Items/Gem/SkillGemAscendancyMetaRangedAttackOnIgnite": {
-    "name": "[DNT] Meta Ranged Attack on Ignite",
+    "name": "[DNT-UNUSED] Meta Ranged Attack on Ignite",
     "gemType": "spirit"
   },
   "Metadata/Items/Gem/SkillGemAscendancyMetaRangedAttackOnShock": {
-    "name": "[DNT] Meta Ranged Attack on Shock",
+    "name": "[DNT-UNUSED] Meta Ranged Attack on Shock",
     "gemType": "spirit"
   },
   "Metadata/Items/Gem/SkillGemAscendancyMirageDeadeye": {
@@ -163,8 +211,20 @@
     "name": "Acidic Concoction",
     "gemType": "active"
   },
+  "Metadata/Items/Gem/SkillGemAscendancyPyromanticPact": {
+    "name": "Pyromantic Pact",
+    "gemType": "active"
+  },
   "Metadata/Items/Gem/SkillGemAscendancyQueensProcession": {
     "name": "Queen's Procession",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gem/SkillGemAscendancyRedbladeForge": {
+    "name": "Forge of the Molten One",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gem/SkillGemAscendancyRemnantsOfKalguur": {
+    "name": "Remnants of Kalguur",
     "gemType": "active"
   },
   "Metadata/Items/Gem/SkillGemAscendancyRitualSacrifice": {
@@ -228,7 +288,7 @@
     "gemType": "active"
   },
   "Metadata/Items/Gem/SkillGemAscendancyWitchHunterMark": {
-    "name": "[DNT] UNUSED",
+    "name": "[DNT-UNUSED] UNUSED",
     "gemType": "active"
   },
   "Metadata/Items/Gem/SkillGemAscendanyMetaDeadeyeMarks": {
@@ -247,6 +307,10 @@
     "name": "Fury of the Mountain",
     "gemType": "active"
   },
+  "Metadata/Items/Gem/SkillGemBeetleSwarm": {
+    "name": "Beetle Swarm",
+    "gemType": "active"
+  },
   "Metadata/Items/Gem/SkillGemBerserk": {
     "name": "Berserk",
     "gemType": "active"
@@ -255,12 +319,24 @@
     "name": "Black Powder Blitz",
     "gemType": "active"
   },
+  "Metadata/Items/Gem/SkillGemBlazingVortex": {
+    "name": "Blazing Vortex",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gem/SkillGemBlessingOfLunaris": {
+    "name": "Blessing of Lunaris",
+    "gemType": "active"
+  },
   "Metadata/Items/Gem/SkillGemBlink": {
     "name": "Blink",
     "gemType": "active"
   },
   "Metadata/Items/Gem/SkillGemBlinkSandPlayer": {
-    "name": "Blink",
+    "name": "Sand Blink",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gem/SkillGemBloodSacrifice": {
+    "name": "Blood Sacrifice",
     "gemType": "active"
   },
   "Metadata/Items/Gem/SkillGemBloodhoundsMark": {
@@ -303,12 +379,24 @@
     "name": "Convalescence",
     "gemType": "active"
   },
+  "Metadata/Items/Gem/SkillGemCorruptedBoil": {
+    "name": "[DNT] Corrupted Boil",
+    "gemType": "active"
+  },
   "Metadata/Items/Gem/SkillGemCrossbowRequiem": {
     "name": "Requiem",
     "gemType": "active"
   },
   "Metadata/Items/Gem/SkillGemCullTheWeak": {
     "name": "Cull The Weak",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gem/SkillGemCyclone": {
+    "name": "Cyclone",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gem/SkillGemDancingMirages": {
+    "name": "Dancing Mirages",
     "gemType": "active"
   },
   "Metadata/Items/Gem/SkillGemDarkEffigy": {
@@ -359,6 +447,10 @@
     "name": "Emergency Reload",
     "gemType": "active"
   },
+  "Metadata/Items/Gem/SkillGemEngulfInDarknessFromHitWithChaosSkills": {
+    "name": "Engulf in Darkness",
+    "gemType": "active"
+  },
   "Metadata/Items/Gem/SkillGemEntangle": {
     "name": "Entangle",
     "gemType": "active"
@@ -395,8 +487,8 @@
     "name": "Fireball",
     "gemType": "active"
   },
-  "Metadata/Items/Gem/SkillGemFlameLink": {
-    "name": "[DNT] Flame Link",
+  "Metadata/Items/Gem/SkillGemFlameEffigy": {
+    "name": "Burning Effigy",
     "gemType": "active"
   },
   "Metadata/Items/Gem/SkillGemFlashGrenade": {
@@ -436,7 +528,7 @@
     "gemType": "active"
   },
   "Metadata/Items/Gem/SkillGemGalvanicShards": {
-    "name": "Galvanic Shards",
+    "name": "Shockburst Shards",
     "gemType": "active"
   },
   "Metadata/Items/Gem/SkillGemGasArrow": {
@@ -455,12 +547,24 @@
     "name": "Gemini Surge",
     "gemType": "active"
   },
+  "Metadata/Items/Gem/SkillGemGeyser": {
+    "name": "Geyser",
+    "gemType": "active"
+  },
   "Metadata/Items/Gem/SkillGemGlacialBolt": {
     "name": "Glacial Bolt",
     "gemType": "active"
   },
+  "Metadata/Items/Gem/SkillGemGravenStakes": {
+    "name": "Graven Stakes",
+    "gemType": "active"
+  },
   "Metadata/Items/Gem/SkillGemGrimFeast": {
     "name": "Grim Feast",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gem/SkillGemGuillotineDrop": {
+    "name": "Guillotine",
     "gemType": "active"
   },
   "Metadata/Items/Gem/SkillGemHailstormRounds": {
@@ -487,12 +591,20 @@
     "name": "Herald of Blood",
     "gemType": "active"
   },
+  "Metadata/Items/Gem/SkillGemHeraldOfChayula": {
+    "name": "Herald of Chayula",
+    "gemType": "active"
+  },
   "Metadata/Items/Gem/SkillGemHeraldOfPlague": {
     "name": "Herald of Plague",
     "gemType": "active"
   },
   "Metadata/Items/Gem/SkillGemHighVelocityRounds": {
     "name": "High Velocity Rounds",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gem/SkillGemHolyflameLink": {
+    "name": "Holyflame Link",
     "gemType": "active"
   },
   "Metadata/Items/Gem/SkillGemHydra": {
@@ -519,6 +631,10 @@
     "name": "Icestorm",
     "gemType": "active"
   },
+  "Metadata/Items/Gem/SkillGemIdleHands": {
+    "name": "Idle Hands",
+    "gemType": "active"
+  },
   "Metadata/Items/Gem/SkillGemIncendiaryShot": {
     "name": "Incendiary Shot",
     "gemType": "active"
@@ -532,7 +648,7 @@
     "gemType": "active"
   },
   "Metadata/Items/Gem/SkillGemLightlessStalker": {
-    "name": "[DNT] Lightless Stalker",
+    "name": "Lightless Stalker",
     "gemType": "active"
   },
   "Metadata/Items/Gem/SkillGemLightningRod": {
@@ -571,17 +687,29 @@
     "name": "Mantra of Destruction",
     "gemType": "active"
   },
+  "Metadata/Items/Gem/SkillGemMechanicalLimits": {
+    "name": "[DNT] Mechanical Limits",
+    "gemType": "active"
+  },
   "Metadata/Items/Gem/SkillGemMirageArcher": {
-    "name": "Mirage Archer",
+    "name": "Projected Mirage",
     "gemType": "spirit"
   },
   "Metadata/Items/Gem/SkillGemMoltenBlast": {
     "name": "Molten Blast",
     "gemType": "active"
   },
+  "Metadata/Items/Gem/SkillGemMoltenForge": {
+    "name": "Molten Forge",
+    "gemType": "active"
+  },
   "Metadata/Items/Gem/SkillGemMortarCannon": {
     "name": "Mortar Cannon",
     "gemType": "spirit"
+  },
+  "Metadata/Items/Gem/SkillGemMountedCharge": {
+    "name": "Liberator's Chariot",
+    "gemType": "active"
   },
   "Metadata/Items/Gem/SkillGemOilBarrage": {
     "name": "Oil Barrage",
@@ -596,6 +724,22 @@
     "gemType": "active"
   },
   "Metadata/Items/Gem/SkillGemParry": {
+    "name": "Parry",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gem/SkillGemParryDagger": {
+    "name": "Parry",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gem/SkillGemParryQuarterstaff": {
+    "name": "Parry",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gem/SkillGemParrySword": {
+    "name": "Parry",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gem/SkillGemParrySwordTwoHand": {
     "name": "Parry",
     "gemType": "active"
   },
@@ -699,6 +843,10 @@
     "name": "Spear Throw",
     "gemType": "active"
   },
+  "Metadata/Items/Gem/SkillGemPlayerDefaultSwordShield": {
+    "name": "Sword Slash",
+    "gemType": "active"
+  },
   "Metadata/Items/Gem/SkillGemPlayerDefaultSwordSword": {
     "name": "Sword Slash",
     "gemType": "active"
@@ -728,7 +876,7 @@
     "gemType": "active"
   },
   "Metadata/Items/Gem/SkillGemPrimalAvatarQuadrillaSlam": {
-    "name": "[DNT] Primal Quadrilla Slam",
+    "name": "[DNT-UNUSED] Primal Quadrilla Slam",
     "gemType": "active"
   },
   "Metadata/Items/Gem/SkillGemPrimalBounty": {
@@ -767,6 +915,14 @@
     "name": "[DNT] Red Queen's Visage",
     "gemType": "active"
   },
+  "Metadata/Items/Gem/SkillGemRedirection": {
+    "name": "Redirection",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gem/SkillGemReleaseToxins": {
+    "name": "Release Toxins",
+    "gemType": "active"
+  },
   "Metadata/Items/Gem/SkillGemResonatingShield": {
     "name": "Resonating Shield",
     "gemType": "active"
@@ -783,6 +939,22 @@
     "name": "Scavenged Plating",
     "gemType": "active"
   },
+  "Metadata/Items/Gem/SkillGemScrapCollector": {
+    "name": "Scrap Collector",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gem/SkillGemShadowAssault": {
+    "name": "Shadow Assault",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gem/SkillGemShadowIllusion": {
+    "name": "Shadow Illusion",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gem/SkillGemShadowstep": {
+    "name": "Shadowstep",
+    "gemType": "active"
+  },
   "Metadata/Items/Gem/SkillGemShardScavenger": {
     "name": "Shard Scavenger",
     "gemType": "active"
@@ -796,7 +968,7 @@
     "gemType": "active"
   },
   "Metadata/Items/Gem/SkillGemShockburstRounds": {
-    "name": "Shockburst Rounds",
+    "name": "Galvanic Rounds",
     "gemType": "active"
   },
   "Metadata/Items/Gem/SkillGemShockchainArrow": {
@@ -843,8 +1015,16 @@
     "name": "Spellslinger",
     "gemType": "spirit"
   },
+  "Metadata/Items/Gem/SkillGemSpiritOfTheFox": {
+    "name": "[DNT-UNUSED] Spirit of the Fox",
+    "gemType": "active"
+  },
   "Metadata/Items/Gem/SkillGemStampede": {
     "name": "Stampede",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gem/SkillGemStoneWard": {
+    "name": "Stone Ward",
     "gemType": "active"
   },
   "Metadata/Items/Gem/SkillGemStormLance": {
@@ -861,6 +1041,14 @@
   },
   "Metadata/Items/Gem/SkillGemStormcallerArrow": {
     "name": "Stormcaller Arrow",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gem/SkillGemStormhunt": {
+    "name": "Stormhunt",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gem/SkillGemSulphiteGrenade": {
+    "name": "Sulphite Grenade",
     "gemType": "active"
   },
   "Metadata/Items/Gem/SkillGemTameBeast": {
@@ -893,6 +1081,10 @@
   },
   "Metadata/Items/Gem/SkillGemToxicGrowth": {
     "name": "Toxic Growth",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gem/SkillGemTrapConduit": {
+    "name": "Conduit",
     "gemType": "active"
   },
   "Metadata/Items/Gem/SkillGemTriggeredAbyssalApparition": {
@@ -935,6 +1127,10 @@
     "name": "Spark",
     "gemType": "active"
   },
+  "Metadata/Items/Gem/SkillGemUniqueSandsOfTimeSuspendInTime": {
+    "name": "Suspend in Time",
+    "gemType": "active"
+  },
   "Metadata/Items/Gem/SkillGemUnusable": {
     "name": "Removed Skill",
     "gemType": "active"
@@ -945,6 +1141,10 @@
   },
   "Metadata/Items/Gem/SkillGemVineArrow": {
     "name": "Vine Arrow",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gem/SkillGemViridisWrath": {
+    "name": "[DNT] Viridi's Wrath",
     "gemType": "active"
   },
   "Metadata/Items/Gem/SkillGemVoltaicMark": {
@@ -1035,6 +1235,10 @@
     "name": "Advancing Storm",
     "gemType": "support"
   },
+  "Metadata/Items/Gem/SupportGemAhuanasAid": {
+    "name": "Ahuana's Aid",
+    "gemType": "support"
+  },
   "Metadata/Items/Gem/SupportGemAlignment": {
     "name": "Alignment I",
     "gemType": "support"
@@ -1052,7 +1256,7 @@
     "gemType": "support"
   },
   "Metadata/Items/Gem/SupportGemAmbrosia": {
-    "name": "Ambrosia",
+    "name": "Ambrosia I",
     "gemType": "support"
   },
   "Metadata/Items/Gem/SupportGemAmbrosiaTwo": {
@@ -1068,7 +1272,7 @@
     "gemType": "support"
   },
   "Metadata/Items/Gem/SupportGemAmmoConservationThree": {
-    "name": "Ammo Conservation III",
+    "name": "Measured Ammo Conservation",
     "gemType": "support"
   },
   "Metadata/Items/Gem/SupportGemAmmoConservationTwo": {
@@ -1081,10 +1285,6 @@
   },
   "Metadata/Items/Gem/SupportGemAncestralCall": {
     "name": "Ancestral Call I",
-    "gemType": "support"
-  },
-  "Metadata/Items/Gem/SupportGemAncestralCallThree": {
-    "name": "Ancestral Call III",
     "gemType": "support"
   },
   "Metadata/Items/Gem/SupportGemAncestralCallTwo": {
@@ -1121,6 +1321,10 @@
   },
   "Metadata/Items/Gem/SupportGemArmourExplosion": {
     "name": "Armour Explosion",
+    "gemType": "support"
+  },
+  "Metadata/Items/Gem/SupportGemArmourImplosion": {
+    "name": "Armour Implosion",
     "gemType": "support"
   },
   "Metadata/Items/Gem/SupportGemArmsLength": {
@@ -1172,7 +1376,7 @@
     "gemType": "support"
   },
   "Metadata/Items/Gem/SupportGemBiddingThree": {
-    "name": "Bidding III",
+    "name": "Master's Will",
     "gemType": "support"
   },
   "Metadata/Items/Gem/SupportGemBiddingTwo": {
@@ -1271,6 +1475,10 @@
     "name": "Clash",
     "gemType": "support"
   },
+  "Metadata/Items/Gem/SupportGemColdInhibitor": {
+    "name": "Cold Inhibitor",
+    "gemType": "support"
+  },
   "Metadata/Items/Gem/SupportGemCombatReload": {
     "name": "Ratha's Assault",
     "gemType": "support"
@@ -1281,6 +1489,10 @@
   },
   "Metadata/Items/Gem/SupportGemCommiserate": {
     "name": "Commiserate",
+    "gemType": "support"
+  },
+  "Metadata/Items/Gem/SupportGemConceal": {
+    "name": "Conceal",
     "gemType": "support"
   },
   "Metadata/Items/Gem/SupportGemConcoct": {
@@ -1315,6 +1527,10 @@
     "name": "Crazed Minions",
     "gemType": "support"
   },
+  "Metadata/Items/Gem/SupportGemCrazedMinionsTwo": {
+    "name": "From the Icy Brink",
+    "gemType": "support"
+  },
   "Metadata/Items/Gem/SupportGemCrystallineShards": {
     "name": "Crystalline Shards",
     "gemType": "support"
@@ -1347,6 +1563,10 @@
     "name": "Daresso's Passion",
     "gemType": "support"
   },
+  "Metadata/Items/Gem/SupportGemDarktonguesReproach": {
+    "name": "Darktongue's Reproach",
+    "gemType": "support"
+  },
   "Metadata/Items/Gem/SupportGemDauntless": {
     "name": "Dauntless",
     "gemType": "support"
@@ -1361,6 +1581,10 @@
   },
   "Metadata/Items/Gem/SupportGemDeadlyResolve": {
     "name": "Deadly Resolve",
+    "gemType": "support"
+  },
+  "Metadata/Items/Gem/SupportGemDeatheater": {
+    "name": "Deatheater",
     "gemType": "support"
   },
   "Metadata/Items/Gem/SupportGemDeathmarch": {
@@ -1452,7 +1676,7 @@
     "gemType": "support"
   },
   "Metadata/Items/Gem/SupportGemDurability": {
-    "name": "Durability",
+    "name": "Durability I",
     "gemType": "support"
   },
   "Metadata/Items/Gem/SupportGemEmbitter": {
@@ -1519,6 +1743,10 @@
     "name": "Selfless Remnants",
     "gemType": "support"
   },
+  "Metadata/Items/Gem/SupportGemFireInhibitor": {
+    "name": "Fire Inhibitor",
+    "gemType": "support"
+  },
   "Metadata/Items/Gem/SupportGemFirstBlood": {
     "name": "First Blood",
     "gemType": "support"
@@ -1528,7 +1756,7 @@
     "gemType": "support"
   },
   "Metadata/Items/Gem/SupportGemFlamepierce": {
-    "name": "Flamepierce",
+    "name": "Innocence's Ambition",
     "gemType": "support"
   },
   "Metadata/Items/Gem/SupportGemFlow": {
@@ -1548,19 +1776,19 @@
     "gemType": "support"
   },
   "Metadata/Items/Gem/SupportGemFreezefork": {
-    "name": "Freezefork",
+    "name": "Sin's Lament",
     "gemType": "support"
   },
   "Metadata/Items/Gem/SupportGemFreshClip": {
-    "name": "Fresh Clip I",
+    "name": "Fresh Clip",
     "gemType": "support"
   },
   "Metadata/Items/Gem/SupportGemFreshClipTwo": {
-    "name": "Fresh Clip II",
+    "name": "Rapid Clip",
     "gemType": "support"
   },
   "Metadata/Items/Gem/SupportGemFromTheGrave": {
-    "name": "[DNT] From the Grave",
+    "name": "[DNT-UNUSED] From the Grave",
     "gemType": "support"
   },
   "Metadata/Items/Gem/SupportGemFrozenSpite": {
@@ -1589,6 +1817,10 @@
   },
   "Metadata/Items/Gem/SupportGemGreybeardsFuse": {
     "name": "[DNT] Greybeard's Fuse",
+    "gemType": "support"
+  },
+  "Metadata/Items/Gem/SupportGemGroundingRod": {
+    "name": "Grounding Rod",
     "gemType": "support"
   },
   "Metadata/Items/Gem/SupportGemGrudge": {
@@ -1667,8 +1899,12 @@
     "name": "Incision",
     "gemType": "support"
   },
+  "Metadata/Items/Gem/SupportGemInfusionInhibitor": {
+    "name": "Infusion Inhibitor",
+    "gemType": "support"
+  },
   "Metadata/Items/Gem/SupportGemInhibitor": {
-    "name": "Inhibitor",
+    "name": "Charge Inhibitor",
     "gemType": "support"
   },
   "Metadata/Items/Gem/SupportGemInnervate": {
@@ -1680,7 +1916,7 @@
     "gemType": "support"
   },
   "Metadata/Items/Gem/SupportGemInterlude": {
-    "name": "Remnant Potency I",
+    "name": "Remnant Potency",
     "gemType": "support"
   },
   "Metadata/Items/Gem/SupportGemInterludeThree": {
@@ -1688,7 +1924,7 @@
     "gemType": "support"
   },
   "Metadata/Items/Gem/SupportGemInterludeTwo": {
-    "name": "Remnant Potency II",
+    "name": "Remnant Resonance",
     "gemType": "support"
   },
   "Metadata/Items/Gem/SupportGemIronGrip": {
@@ -1739,8 +1975,12 @@
     "name": "Leverage",
     "gemType": "support"
   },
+  "Metadata/Items/Gem/SupportGemLightningInhibitor": {
+    "name": "Lightning Inhibitor",
+    "gemType": "support"
+  },
   "Metadata/Items/Gem/SupportGemLivingLightning": {
-    "name": "Living Lightning",
+    "name": "Living Lightning I",
     "gemType": "support"
   },
   "Metadata/Items/Gem/SupportGemLivingLightningTwo": {
@@ -1759,6 +1999,10 @@
     "name": "Loyalty",
     "gemType": "support"
   },
+  "Metadata/Items/Gem/SupportGemLundarasGale": {
+    "name": "Lundara's Gale",
+    "gemType": "support"
+  },
   "Metadata/Items/Gem/SupportGemMagnetism": {
     "name": "Magnetic Remnants",
     "gemType": "support"
@@ -1769,6 +2013,10 @@
   },
   "Metadata/Items/Gem/SupportGemMedvedsFelling": {
     "name": "Medved's Felling",
+    "gemType": "support"
+  },
+  "Metadata/Items/Gem/SupportGemMeginordsPride": {
+    "name": "Meginord's Pride",
     "gemType": "support"
   },
   "Metadata/Items/Gem/SupportGemMhachasGuidance": {
@@ -1852,11 +2100,11 @@
     "gemType": "support"
   },
   "Metadata/Items/Gem/SupportGemProfanity": {
-    "name": "Profanity I",
+    "name": "Profanity",
     "gemType": "support"
   },
   "Metadata/Items/Gem/SupportGemProfanityTwo": {
-    "name": "Profanity II",
+    "name": "Pervasive Profanity",
     "gemType": "support"
   },
   "Metadata/Items/Gem/SupportGemPrototypeSeventeen": {
@@ -1920,7 +2168,7 @@
     "gemType": "support"
   },
   "Metadata/Items/Gem/SupportGemRefractionThree": {
-    "name": "Refraction III",
+    "name": "Subjugation",
     "gemType": "support"
   },
   "Metadata/Items/Gem/SupportGemRefractionTwo": {
@@ -1988,7 +2236,7 @@
     "gemType": "support"
   },
   "Metadata/Items/Gem/SupportGemRupture": {
-    "name": "Rupture",
+    "name": "Compound Fracture",
     "gemType": "support"
   },
   "Metadata/Items/Gem/SupportGemRustedSpikes": {
@@ -2024,7 +2272,7 @@
     "gemType": "support"
   },
   "Metadata/Items/Gem/SupportGemSingleOut": {
-    "name": "Mark for Death",
+    "name": "Mark for Death I",
     "gemType": "support"
   },
   "Metadata/Items/Gem/SupportGemSingleOutTwo": {
@@ -2057,6 +2305,10 @@
   },
   "Metadata/Items/Gem/SupportGemSpellCascade": {
     "name": "Spell Cascade",
+    "gemType": "support"
+  },
+  "Metadata/Items/Gem/SupportGemSplinteringIce": {
+    "name": "Splintering Ice",
     "gemType": "support"
   },
   "Metadata/Items/Gem/SupportGemSplinteringTotem": {
@@ -2092,7 +2344,7 @@
     "gemType": "support"
   },
   "Metadata/Items/Gem/SupportGemStoneSlamAegis": {
-    "name": "[DNT] Stone Slam Aegis",
+    "name": "[DNT-UNUSED] Stone Slam Aegis",
     "gemType": "support"
   },
   "Metadata/Items/Gem/SupportGemStormchain": {
@@ -2123,12 +2375,16 @@
     "name": "Encroaching Ground",
     "gemType": "support"
   },
+  "Metadata/Items/Gem/SupportGemSurpriseAttack": {
+    "name": "[DNT] Surprise Attack",
+    "gemType": "support"
+  },
   "Metadata/Items/Gem/SupportGemSwiftAffliction": {
     "name": "Swift Affliction I",
     "gemType": "support"
   },
   "Metadata/Items/Gem/SupportGemSwiftAfflictionThree": {
-    "name": "Swift Affliction III",
+    "name": "Acute Affliction",
     "gemType": "support"
   },
   "Metadata/Items/Gem/SupportGemSwiftAfflictionTwo": {
@@ -2188,7 +2444,7 @@
     "gemType": "support"
   },
   "Metadata/Items/Gem/SupportGemTotemicAegis": {
-    "name": "[DNT] Totemic Aegis",
+    "name": "[DNT-UNUSED] Totemic Aegis",
     "gemType": "support"
   },
   "Metadata/Items/Gem/SupportGemTremors": {
@@ -2264,11 +2520,11 @@
     "gemType": "support"
   },
   "Metadata/Items/Gem/SupportGemUpheaval": {
-    "name": "Upheaval I",
+    "name": "Upheaval",
     "gemType": "support"
   },
   "Metadata/Items/Gem/SupportGemUpheavalTwo": {
-    "name": "Upheaval II",
+    "name": "Seismic Upheaval",
     "gemType": "support"
   },
   "Metadata/Items/Gem/SupportGemUpwelling": {
@@ -2335,8 +2591,12 @@
     "name": "Warm Blooded",
     "gemType": "support"
   },
+  "Metadata/Items/Gem/SupportGemWastingHex": {
+    "name": "Wasting Hex",
+    "gemType": "support"
+  },
   "Metadata/Items/Gem/SupportGemWendigosAuthority": {
-    "name": "[DNT] Wendigos Authority",
+    "name": "[DNT-UNUSED] Wendigos Authority",
     "gemType": "support"
   },
   "Metadata/Items/Gem/SupportGemWendigosPareidolia": {
@@ -2419,6 +2679,10 @@
     "name": "Abyssal Pact",
     "gemType": "active"
   },
+  "Metadata/Items/Gems/SkillGemAncestralWarrior": {
+    "name": "[DNT] Ancestral Warrior",
+    "gemType": "active"
+  },
   "Metadata/Items/Gems/SkillGemAncestralWarriorTotem": {
     "name": "Ancestral Warrior Totem",
     "gemType": "spirit"
@@ -2447,8 +2711,16 @@
     "name": "Arctic Armour",
     "gemType": "active"
   },
+  "Metadata/Items/Gems/SkillGemArcticTombPlayer": {
+    "name": "Arctic Tomb",
+    "gemType": "active"
+  },
   "Metadata/Items/Gems/SkillGemArmourBreaker": {
     "name": "Armour Breaker",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gems/SkillGemArohonguiBloodMoon": {
+    "name": "Arohongui's Bloodmoon",
     "gemType": "active"
   },
   "Metadata/Items/Gems/SkillGemArtilleryBallista": {
@@ -2459,12 +2731,52 @@
     "name": "Apocalypse",
     "gemType": "active"
   },
+  "Metadata/Items/Gems/SkillGemAscendancyBloodOfTheArena": {
+    "name": "Blood of the Arena",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gems/SkillGemAscendancyBloodstalker": {
+    "name": "Bloodstalker",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gems/SkillGemAscendancyConductiveRunes": {
+    "name": "Conductive Runes",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gems/SkillGemAscendancyDartTraps": {
+    "name": "Dart Traps",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gems/SkillGemAscendancyFragmentsOfThePast": {
+    "name": "Fragments Of The Past",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gems/SkillGemAscendancyIntoTheShadows": {
+    "name": "Into The Shadows",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gems/SkillGemAscendancySandOfTheSlums": {
+    "name": "Sand of the Dunes",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gems/SkillGemAscendancyScapegoat": {
+    "name": "Scapegoat",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gems/SkillGemAscendancySquireCompanion": {
+    "name": "Summon Squire",
+    "gemType": "spirit"
+  },
   "Metadata/Items/Gems/SkillGemAscendancySupportingFire": {
     "name": "Supporting Fire",
     "gemType": "active"
   },
   "Metadata/Items/Gems/SkillGemAscendancyVirtuousBarrier": {
     "name": "Virtuous Barrier",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gems/SkillGemAssassinsMark": {
+    "name": "Assassin's Mark",
     "gemType": "active"
   },
   "Metadata/Items/Gems/SkillGemAxeChop": {
@@ -2507,6 +2819,10 @@
     "name": "Ball Lightning",
     "gemType": "active"
   },
+  "Metadata/Items/Gems/SkillGemBallisticFleshChunk": {
+    "name": "[DNT-UNUSED] BallisticFleshChunk",
+    "gemType": "active"
+  },
   "Metadata/Items/Gems/SkillGemBarrage": {
     "name": "Barrage",
     "gemType": "active"
@@ -2514,6 +2830,14 @@
   "Metadata/Items/Gems/SkillGemBarrierInvocation": {
     "name": "Barrier Invocation",
     "gemType": "spirit"
+  },
+  "Metadata/Items/Gems/SkillGemBastionOfLight": {
+    "name": "Bastion of Light",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gems/SkillGemBatwingBrume": {
+    "name": "Batwing Brume",
+    "gemType": "active"
   },
   "Metadata/Items/Gems/SkillGemBearMaul": {
     "name": "Maul",
@@ -2531,6 +2855,10 @@
     "name": "Bitter Dead",
     "gemType": "active"
   },
+  "Metadata/Items/Gems/SkillGemBladeConduit": {
+    "name": "Blade Conduit",
+    "gemType": "active"
+  },
   "Metadata/Items/Gems/SkillGemBladeDance": {
     "name": "[DNT-UNUSED] Blade Dance",
     "gemType": "active"
@@ -2539,12 +2867,48 @@
     "name": "[DNT-UNUSED] Blade Nova",
     "gemType": "active"
   },
+  "Metadata/Items/Gems/SkillGemBladeOfNight": {
+    "name": "Blade of Night",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gems/SkillGemBladePlunge": {
+    "name": "Blade Plunge",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gems/SkillGemBladeVortex": {
+    "name": "Blade Vortex",
+    "gemType": "active"
+  },
   "Metadata/Items/Gems/SkillGemBlasphemy": {
     "name": "Blasphemy",
     "gemType": "spirit"
   },
+  "Metadata/Items/Gems/SkillGemBlazingGlare": {
+    "name": "Blazing Glare",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gems/SkillGemBloodHarvestReservation": {
+    "name": "Feasting Blade",
+    "gemType": "active"
+  },
   "Metadata/Items/Gems/SkillGemBloodHunt": {
     "name": "Blood Hunt",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gems/SkillGemBloodRage": {
+    "name": "Blood Rage",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gems/SkillGemBloodiedBlade": {
+    "name": "Bloodied Blade",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gems/SkillGemBlueflameBracersChargedflame": {
+    "name": "Chargedflame",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gems/SkillGemBlueflameBracersFrostflame": {
+    "name": "Frostflame",
     "gemType": "active"
   },
   "Metadata/Items/Gems/SkillGemBoneOffering": {
@@ -2555,8 +2919,32 @@
     "name": "Boneshatter",
     "gemType": "active"
   },
+  "Metadata/Items/Gems/SkillGemBonespearField": {
+    "name": "Bonespear Field",
+    "gemType": "active"
+  },
   "Metadata/Items/Gems/SkillGemBriarpatch": {
     "name": "Briarpatch",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gems/SkillGemBrinerotConduit": {
+    "name": "Conduit of the Stormy Seas",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gems/SkillGemBunkerbuster": {
+    "name": "Bunkerbuster",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gems/SkillGemByrnabasTornadoCold": {
+    "name": "Storm Caster",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gems/SkillGemByrnabasTornadoLightning": {
+    "name": "Storm Caster",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gems/SkillGemCandlemakersIncinerate": {
+    "name": "Candlemaker's Incinerate",
     "gemType": "active"
   },
   "Metadata/Items/Gems/SkillGemCastCurseOnBlock": {
@@ -2623,16 +3011,52 @@
     "name": "Cast while Channelling",
     "gemType": "spirit"
   },
+  "Metadata/Items/Gems/SkillGemChaosInfuser": {
+    "name": "[DNT] ChaosInfuser",
+    "gemType": "active"
+  },
   "Metadata/Items/Gems/SkillGemChaosbolt": {
     "name": "Chaos Bolt",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gems/SkillGemChargedBladeBolts": {
+    "name": "[DNT-UNUSED] ChargedBladeBolts",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gems/SkillGemChargedSlash": {
+    "name": "Charged Slash",
     "gemType": "active"
   },
   "Metadata/Items/Gems/SkillGemChargedStaff": {
     "name": "Charged Staff",
     "gemType": "active"
   },
+  "Metadata/Items/Gems/SkillGemChayulaClone": {
+    "name": "Keeper of the Flame",
+    "gemType": "spirit"
+  },
+  "Metadata/Items/Gems/SkillGemChayulaCloneBodySwap": {
+    "name": "Dreamer's Path",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gems/SkillGemChayulasGrasp": {
+    "name": "Chayula's Grasp",
+    "gemType": "active"
+  },
   "Metadata/Items/Gems/SkillGemClawRake": {
     "name": "[DNT-UNUSED] Claw Rake",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gems/SkillGemCloakOfDarkness": {
+    "name": "Cloak of Darkness",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gems/SkillGemClusterTrap": {
+    "name": "Cluster Trap",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gems/SkillGemCobraLash": {
+    "name": "Cobra Lash",
     "gemType": "active"
   },
   "Metadata/Items/Gems/SkillGemCoilingBolts": {
@@ -2647,6 +3071,10 @@
     "name": "Comet",
     "gemType": "active"
   },
+  "Metadata/Items/Gems/SkillGemConcussiveTrap": {
+    "name": "Concussive Trap",
+    "gemType": "active"
+  },
   "Metadata/Items/Gems/SkillGemConductiveRunes": {
     "name": "Conductive Runes",
     "gemType": "active"
@@ -2657,6 +3085,10 @@
   },
   "Metadata/Items/Gems/SkillGemContagion": {
     "name": "Contagion",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gems/SkillGemContingencyPlan": {
+    "name": "Contingency Plan",
     "gemType": "active"
   },
   "Metadata/Items/Gems/SkillGemCorpseCloud": {
@@ -2672,12 +3104,40 @@
     "gemType": "active"
   },
   "Metadata/Items/Gems/SkillGemCrushingEarth": {
-    "name": "[DNT] Crushing Earth",
+    "name": "Crushing Earth",
     "gemType": "active"
   },
   "Metadata/Items/Gems/SkillGemCrushingFear": {
     "name": "Crushing Fear",
     "gemType": "active"
+  },
+  "Metadata/Items/Gems/SkillGemCulturalBannerEzomyte": {
+    "name": "Ezomyte Standard",
+    "gemType": "spirit"
+  },
+  "Metadata/Items/Gems/SkillGemCulturalBannerKalguur": {
+    "name": "Kalguuran Standard",
+    "gemType": "spirit"
+  },
+  "Metadata/Items/Gems/SkillGemCulturalBannerKarui": {
+    "name": "Karui Standard",
+    "gemType": "spirit"
+  },
+  "Metadata/Items/Gems/SkillGemCulturalBannerMaraketh": {
+    "name": "Maraketh Standard",
+    "gemType": "spirit"
+  },
+  "Metadata/Items/Gems/SkillGemCulturalBannerVaal": {
+    "name": "Vaal Standard",
+    "gemType": "spirit"
+  },
+  "Metadata/Items/Gems/SkillGemCurtainCall": {
+    "name": "Curtain Call",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gems/SkillGemDarkInvocation": {
+    "name": "[DNT] Dark Invocation",
+    "gemType": "spirit"
   },
   "Metadata/Items/Gems/SkillGemDarkPact": {
     "name": "Dark Pact",
@@ -2687,12 +3147,24 @@
     "name": "His Dark Horizon",
     "gemType": "active"
   },
+  "Metadata/Items/Gems/SkillGemDeadRinger": {
+    "name": "Dead Ringer",
+    "gemType": "spirit"
+  },
+  "Metadata/Items/Gems/SkillGemDeathBlast": {
+    "name": "[DNT] Death Blast",
+    "gemType": "active"
+  },
   "Metadata/Items/Gems/SkillGemDemonMagus": {
     "name": "Demon Magus",
     "gemType": "spirit"
   },
   "Metadata/Items/Gems/SkillGemDespair": {
     "name": "Despair",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gems/SkillGemDetonate": {
+    "name": "Detonate",
     "gemType": "active"
   },
   "Metadata/Items/Gems/SkillGemDetonateDead": {
@@ -2715,21 +3187,53 @@
     "name": "[DNT-UNUSED] Dodge Roll",
     "gemType": "active"
   },
+  "Metadata/Items/Gems/SkillGemDominate": {
+    "name": "Dominate",
+    "gemType": "active"
+  },
   "Metadata/Items/Gems/SkillGemDominatingAura": {
     "name": "[DNT-UNUSED] Dominating Aura",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gems/SkillGemDuplicity": {
+    "name": "Duplicity",
     "gemType": "active"
   },
   "Metadata/Items/Gems/SkillGemEarthquake": {
     "name": "Earthquake",
     "gemType": "active"
   },
+  "Metadata/Items/Gems/SkillGemEarthrend": {
+    "name": "Earthrend",
+    "gemType": "active"
+  },
   "Metadata/Items/Gems/SkillGemEarthshatter": {
     "name": "Earthshatter",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gems/SkillGemEchoingStrikes": {
+    "name": "Echoing Strikes",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gems/SkillGemEclipse": {
+    "name": "Eclipse",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gems/SkillGemElectrocutionTrap": {
+    "name": "Electrocution Trap",
     "gemType": "active"
   },
   "Metadata/Items/Gems/SkillGemEmberFusillade": {
     "name": "Ember Fusillade",
     "gemType": "active"
+  },
+  "Metadata/Items/Gems/SkillGemEmpoweredMedallion": {
+    "name": "Empower Medallion",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gems/SkillGemEnduringLegacyReservation": {
+    "name": "Enduring Legacy",
+    "gemType": "spirit"
   },
   "Metadata/Items/Gems/SkillGemEnervatingNova": {
     "name": "Enervating Nova",
@@ -2737,6 +3241,10 @@
   },
   "Metadata/Items/Gems/SkillGemEnfeeble": {
     "name": "Enfeeble",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gems/SkillGemEngage": {
+    "name": "Engage",
     "gemType": "active"
   },
   "Metadata/Items/Gems/SkillGemEscapeShot": {
@@ -2747,6 +3255,10 @@
     "name": "Essence Drain",
     "gemType": "active"
   },
+  "Metadata/Items/Gems/SkillGemEternalManaTempest": {
+    "name": "Mana Battery",
+    "gemType": "active"
+  },
   "Metadata/Items/Gems/SkillGemEternalMarch": {
     "name": "Eternal March",
     "gemType": "active"
@@ -2755,8 +3267,24 @@
     "name": "Eternal Rage",
     "gemType": "active"
   },
+  "Metadata/Items/Gems/SkillGemEternalScreams": {
+    "name": "Eternal Screams",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gems/SkillGemEtherealKnives": {
+    "name": "Ethereal Knives",
+    "gemType": "active"
+  },
   "Metadata/Items/Gems/SkillGemEvasiveStrike": {
     "name": "[DNT-UNUSED] Evasive Strike",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gems/SkillGemEviscerate": {
+    "name": "Eviscerate",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gems/SkillGemExecute": {
+    "name": "[DNT] Execute",
     "gemType": "active"
   },
   "Metadata/Items/Gems/SkillGemExplosiveTransmutation": {
@@ -2775,9 +3303,17 @@
     "name": "Falling Thunder",
     "gemType": "active"
   },
+  "Metadata/Items/Gems/SkillGemFangsOfAgnar": {
+    "name": "Fangs of Agnar",
+    "gemType": "active"
+  },
   "Metadata/Items/Gems/SkillGemFerociousRoar": {
     "name": "Ferocious Roar",
     "gemType": "spirit"
+  },
+  "Metadata/Items/Gems/SkillGemFireTrap": {
+    "name": "Fire Trap",
+    "gemType": "active"
   },
   "Metadata/Items/Gems/SkillGemFirebolt": {
     "name": "Firebolt",
@@ -2799,6 +3335,10 @@
     "name": "Flameblast",
     "gemType": "active"
   },
+  "Metadata/Items/Gems/SkillGemFlamewalker": {
+    "name": "Flamewalker",
+    "gemType": "active"
+  },
   "Metadata/Items/Gems/SkillGemFlammability": {
     "name": "Flammability",
     "gemType": "active"
@@ -2813,6 +3353,10 @@
   },
   "Metadata/Items/Gems/SkillGemFreezingShards": {
     "name": "Freezing Shards",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gems/SkillGemFreezingTrap": {
+    "name": "Freezing Trap",
     "gemType": "active"
   },
   "Metadata/Items/Gems/SkillGemFrostBomb": {
@@ -2832,7 +3376,7 @@
     "gemType": "active"
   },
   "Metadata/Items/Gems/SkillGemFungalTerrain": {
-    "name": "[DNT] Fungal Terrain",
+    "name": "Fungal Terrain",
     "gemType": "active"
   },
   "Metadata/Items/Gems/SkillGemFuriousSlam": {
@@ -2867,20 +3411,28 @@
     "name": "Glacial Lance",
     "gemType": "active"
   },
+  "Metadata/Items/Gems/SkillGemGladiatorsProwess": {
+    "name": "Gladiator's Prowess",
+    "gemType": "active"
+  },
   "Metadata/Items/Gems/SkillGemGraveCommand": {
     "name": "His Grave Command",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gems/SkillGemGrimBargain": {
+    "name": "Grim Bargain",
     "gemType": "active"
   },
   "Metadata/Items/Gems/SkillGemGrimPillars": {
     "name": "Grim Pillars",
     "gemType": "active"
   },
-  "Metadata/Items/Gems/SkillGemHarbingerOfMadness": {
-    "name": "Harbinger of Madness",
+  "Metadata/Items/Gems/SkillGemHaemorrhage": {
+    "name": "Haemorrhage",
     "gemType": "active"
   },
-  "Metadata/Items/Gems/SkillGemHazardousHoldout": {
-    "name": "Kinetic Bash",
+  "Metadata/Items/Gems/SkillGemHarbingerOfMadness": {
+    "name": "Harbinger of Madness",
     "gemType": "active"
   },
   "Metadata/Items/Gems/SkillGemHeraldOfAsh": {
@@ -2909,6 +3461,10 @@
   },
   "Metadata/Items/Gems/SkillGemHollowShell": {
     "name": "Hollow Shell",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gems/SkillGemHonourboundBlade": {
+    "name": "Honourbound Blade",
     "gemType": "active"
   },
   "Metadata/Items/Gems/SkillGemHyenaCackle": {
@@ -2943,16 +3499,40 @@
     "name": "Infernal Cry",
     "gemType": "active"
   },
+  "Metadata/Items/Gems/SkillGemInfernalStep": {
+    "name": "Infernal Step",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gems/SkillGemIntimidate": {
+    "name": "Intimidate",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gems/SkillGemIzarosPrototype": {
+    "name": "Izaro's Prototype",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gems/SkillGemJaggedEdge": {
+    "name": "Jagged Edge",
+    "gemType": "active"
+  },
   "Metadata/Items/Gems/SkillGemKillingPalm": {
     "name": "Killing Palm",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gems/SkillGemKineticOverload": {
+    "name": "Kinetic Overload",
     "gemType": "active"
   },
   "Metadata/Items/Gems/SkillGemKnifeFlip": {
     "name": "[DNT-UNUSED] Knife Flip",
     "gemType": "active"
   },
+  "Metadata/Items/Gems/SkillGemKnifeInTheDark": {
+    "name": "[DNT-UNUSED] Knife in the Dark",
+    "gemType": "active"
+  },
   "Metadata/Items/Gems/SkillGemLandslide": {
-    "name": "[DNT] Landslide",
+    "name": "[DNT-UNUSED] Landslide",
     "gemType": "active"
   },
   "Metadata/Items/Gems/SkillGemLeapSlam": {
@@ -2961,6 +3541,10 @@
   },
   "Metadata/Items/Gems/SkillGemLeapingAxeCatch": {
     "name": "[DNT-UNUSED] Leaping Axe Catch",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gems/SkillGemLeechBearer": {
+    "name": "Blood Reservoir",
     "gemType": "active"
   },
   "Metadata/Items/Gems/SkillGemLeylines": {
@@ -2987,17 +3571,33 @@
     "name": "Thundergod's Wrath",
     "gemType": "spirit"
   },
+  "Metadata/Items/Gems/SkillGemLightningTendrils": {
+    "name": "[DNT] Lightning Tendrils",
+    "gemType": "active"
+  },
   "Metadata/Items/Gems/SkillGemLightningWarp": {
     "name": "Lightning Warp",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gems/SkillGemLiguriumSelfSacrificePlayer": {
+    "name": "Self Sacrifice",
     "gemType": "active"
   },
   "Metadata/Items/Gems/SkillGemLingeringIllusion": {
     "name": "Lingering Illusion",
     "gemType": "active"
   },
+  "Metadata/Items/Gems/SkillGemMaligarosPerfection": {
+    "name": "Maligaro's Extraction",
+    "gemType": "active"
+  },
   "Metadata/Items/Gems/SkillGemManaTempest": {
     "name": "Mana Tempest",
     "gemType": "active"
+  },
+  "Metadata/Items/Gems/SkillGemManaforgedInvocation": {
+    "name": "[DNT] Manaforged Invocation",
+    "gemType": "spirit"
   },
   "Metadata/Items/Gems/SkillGemMetaBowTotem": {
     "name": "[DNT-UNUSED] Meta Bow Totem",
@@ -3016,7 +3616,7 @@
     "gemType": "active"
   },
   "Metadata/Items/Gems/SkillGemMistRavenCompanionSwoop": {
-    "name": "[DNT] MistRavenCompanionSwoop",
+    "name": "[DNT-UNUSED] MistRavenCompanionSwoop",
     "gemType": "active"
   },
   "Metadata/Items/Gems/SkillGemMoltenCrash": {
@@ -3027,6 +3627,22 @@
     "name": "Molten Shower",
     "gemType": "active"
   },
+  "Metadata/Items/Gems/SkillGemMountainsWake": {
+    "name": "Mountain's Wake",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gems/SkillGemNightmare": {
+    "name": "Nightmare",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gems/SkillGemNullTrap": {
+    "name": "Null Trap",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gems/SkillGemOakswornFlame": {
+    "name": "Oaksworn Flame",
+    "gemType": "active"
+  },
   "Metadata/Items/Gems/SkillGemOrbOfStorms": {
     "name": "Orb of Storms",
     "gemType": "active"
@@ -3035,12 +3651,36 @@
     "name": "Pain Offering",
     "gemType": "active"
   },
+  "Metadata/Items/Gems/SkillGemPerfectDraw": {
+    "name": "Perfect Draw",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gems/SkillGemPerfectSquall": {
+    "name": "Perfect Squall",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gems/SkillGemPerforate": {
+    "name": "Perforate",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gems/SkillGemPestilentVolley": {
+    "name": "Pestilent Volley",
+    "gemType": "active"
+  },
   "Metadata/Items/Gems/SkillGemPlagueBearer": {
     "name": "Plague Bearer",
     "gemType": "active"
   },
-  "Metadata/Items/Gems/SkillGemPlungingBlade": {
-    "name": "[DNT-UNUSED] Plunging Blade",
+  "Metadata/Items/Gems/SkillGemPoisonCoating": {
+    "name": "[DNT] Poison Coating",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gems/SkillGemPoisonTrap": {
+    "name": "Poison Trap",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gems/SkillGemPowerLeylines": {
+    "name": "Power Leylines",
     "gemType": "active"
   },
   "Metadata/Items/Gems/SkillGemPowerSiphon": {
@@ -3063,12 +3703,24 @@
     "name": "Purity of Lightning",
     "gemType": "active"
   },
+  "Metadata/Items/Gems/SkillGemRadiance": {
+    "name": "Radiance",
+    "gemType": "active"
+  },
   "Metadata/Items/Gems/SkillGemRainOfArrows": {
     "name": "Rain of Arrows",
     "gemType": "active"
   },
   "Metadata/Items/Gems/SkillGemRainOfBlades": {
     "name": "Rain of Blades",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gems/SkillGemRainOfSteel": {
+    "name": "Rain of Steel",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gems/SkillGemRaiseHusk": {
+    "name": "Raise Husk",
     "gemType": "active"
   },
   "Metadata/Items/Gems/SkillGemRaiseZombie": {
@@ -3083,6 +3735,10 @@
     "name": "Reap",
     "gemType": "active"
   },
+  "Metadata/Items/Gems/SkillGemReflection": {
+    "name": "Reflection",
+    "gemType": "active"
+  },
   "Metadata/Items/Gems/SkillGemRefutation": {
     "name": "Refutation",
     "gemType": "active"
@@ -3093,6 +3749,10 @@
   },
   "Metadata/Items/Gems/SkillGemRend": {
     "name": "Rend",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gems/SkillGemRendingDash": {
+    "name": "Rending Dash",
     "gemType": "active"
   },
   "Metadata/Items/Gems/SkillGemRepulsion": {
@@ -3131,6 +3791,14 @@
     "name": "Runic Tempering",
     "gemType": "active"
   },
+  "Metadata/Items/Gems/SkillGemSandScour": {
+    "name": "Sand Scour",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gems/SkillGemSandblast": {
+    "name": "Sandblast",
+    "gemType": "active"
+  },
   "Metadata/Items/Gems/SkillGemSavageFury": {
     "name": "Savage Fury",
     "gemType": "active"
@@ -3139,20 +3807,32 @@
     "name": "His Scattering Calamity",
     "gemType": "active"
   },
+  "Metadata/Items/Gems/SkillGemSeethingMetal": {
+    "name": "Seething Metal",
+    "gemType": "active"
+  },
   "Metadata/Items/Gems/SkillGemSeismicCry": {
     "name": "Seismic Cry",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gems/SkillGemSerpentBearer": {
+    "name": "Serpent Bearer",
     "gemType": "active"
   },
   "Metadata/Items/Gems/SkillGemShadowAmbush": {
     "name": "[DNT-UNUSED] Shadow Ambush",
     "gemType": "active"
   },
-  "Metadata/Items/Gems/SkillGemShadowDash": {
-    "name": "[DNT-UNUSED] Shadow Dash",
+  "Metadata/Items/Gems/SkillGemShadowExtraction": {
+    "name": "Shadow Extraction",
     "gemType": "active"
   },
   "Metadata/Items/Gems/SkillGemShadowThiefSlash": {
     "name": "[DNT-UNUSED] Shadow Thief Slash",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gems/SkillGemShardOfWinter": {
+    "name": "Shard of Winter",
     "gemType": "active"
   },
   "Metadata/Items/Gems/SkillGemShatteringPalm": {
@@ -3167,12 +3847,32 @@
     "name": "Shield Charge",
     "gemType": "active"
   },
+  "Metadata/Items/Gems/SkillGemShieldThrowParryDash": {
+    "name": "Shield Throw",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gems/SkillGemShockAndAwe": {
+    "name": "Shock and Awe",
+    "gemType": "active"
+  },
   "Metadata/Items/Gems/SkillGemShockwaveTotem": {
     "name": "Shockwave Totem",
     "gemType": "active"
   },
+  "Metadata/Items/Gems/SkillGemShrapnelTrap": {
+    "name": "Shrapnel Trap",
+    "gemType": "active"
+  },
   "Metadata/Items/Gems/SkillGemShroud": {
     "name": "Shroud",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gems/SkillGemSiegeOfSands": {
+    "name": "Siege of Sands",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gems/SkillGemSiegeOfTime": {
+    "name": "Siege of Time",
     "gemType": "active"
   },
   "Metadata/Items/Gems/SkillGemSigilOfLife": {
@@ -3181,6 +3881,10 @@
   },
   "Metadata/Items/Gems/SkillGemSigilOfPower": {
     "name": "Sigil of Power",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gems/SkillGemSirensScales": {
+    "name": "Siren's Scales",
     "gemType": "active"
   },
   "Metadata/Items/Gems/SkillGemSkeletalArsonist": {
@@ -3219,8 +3923,16 @@
     "name": "Skeletal Warrior",
     "gemType": "active"
   },
+  "Metadata/Items/Gems/SkillGemSkewer": {
+    "name": "Skewer",
+    "gemType": "active"
+  },
   "Metadata/Items/Gems/SkillGemSkyfall": {
     "name": "Skyfall",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gems/SkillGemSlicingWinds": {
+    "name": "Slicing Winds",
     "gemType": "active"
   },
   "Metadata/Items/Gems/SkillGemSmashToSmithereens": {
@@ -3233,6 +3945,14 @@
   },
   "Metadata/Items/Gems/SkillGemSoulCrystal": {
     "name": "Soul Crystal: {0}",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gems/SkillGemSoulExtraction": {
+    "name": "Soul Extraction",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gems/SkillGemSoulforgedArrows": {
+    "name": "[DNT] SoulfourgedArrows",
     "gemType": "active"
   },
   "Metadata/Items/Gems/SkillGemSoulrend": {
@@ -3272,12 +3992,20 @@
     "gemType": "active"
   },
   "Metadata/Items/Gems/SkillGemSpiralingConspiracy": {
-    "name": "Spiraling Conspiracy",
+    "name": "Spiralling Conspiracy",
     "gemType": "active"
   },
   "Metadata/Items/Gems/SkillGemSpiritVessel": {
     "name": "Spirit Vessel",
     "gemType": "spirit"
+  },
+  "Metadata/Items/Gems/SkillGemSpiritrealmInfusions": {
+    "name": "[DNT] Spiritrealm Infusions",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gems/SkillGemSpiritsOfSolerai": {
+    "name": "Spirits of Solerai",
+    "gemType": "active"
   },
   "Metadata/Items/Gems/SkillGemStaggeringPalm": {
     "name": "Staggering Palm",
@@ -3285,6 +4013,10 @@
   },
   "Metadata/Items/Gems/SkillGemStarbornOnslaught": {
     "name": "Starborn Onslaught",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gems/SkillGemStealthReservation": {
+    "name": "[DNT] Stealth",
     "gemType": "active"
   },
   "Metadata/Items/Gems/SkillGemStormBlade": {
@@ -3295,12 +4027,32 @@
     "name": "Companion: {0}",
     "gemType": "active"
   },
+  "Metadata/Items/Gems/SkillGemSummonBloodboundCleric": {
+    "name": "[DNT] SummonBloodboundCleric",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gems/SkillGemSummonBloodboundCourtesan": {
+    "name": "[DNT] Summon Bloodbound Courtesan",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gems/SkillGemSummonBloodboundFodder": {
+    "name": "[DNT] SummonBloodboundFodder",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gems/SkillGemSummonBloodboundTank": {
+    "name": "[DNT] SummonBloodboundTank",
+    "gemType": "active"
+  },
   "Metadata/Items/Gems/SkillGemSummonMercenaryCompanion": {
     "name": "Summon Companion",
     "gemType": "spirit"
   },
   "Metadata/Items/Gems/SkillGemSummonSpectre": {
     "name": "Spectre: {0}",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gems/SkillGemSummonSpiritOfNgamahu": {
+    "name": "Spirit of Ngamahu",
     "gemType": "active"
   },
   "Metadata/Items/Gems/SkillGemSunder": {
@@ -3319,8 +4071,20 @@
     "name": "[DNT-UNUSED] Sword Lunge",
     "gemType": "active"
   },
+  "Metadata/Items/Gems/SkillGemTasaliosCharge": {
+    "name": "Tasalio's Charge",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gems/SkillGemTearThroughReality": {
+    "name": "Tear Through Reality",
+    "gemType": "active"
+  },
   "Metadata/Items/Gems/SkillGemTempestFlurry": {
     "name": "Tempest Flurry",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gems/SkillGemTempestOfTheMutewind": {
+    "name": "Tempest of the Snowy Peaks",
     "gemType": "active"
   },
   "Metadata/Items/Gems/SkillGemTemporalChains": {
@@ -3347,8 +4111,72 @@
     "name": "Trail of Caltrops",
     "gemType": "active"
   },
+  "Metadata/Items/Gems/SkillGemTransience": {
+    "name": "Transience",
+    "gemType": "active"
+  },
   "Metadata/Items/Gems/SkillGemTreeWhip": {
-    "name": "[DNT] Whip",
+    "name": "[DNT-UNUSED] Whip",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gems/SkillGemTriggeredAcceleratedGrowthOnDrench": {
+    "name": "Accelerated Growth",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gems/SkillGemTriggeredBloodMoonCrystal": {
+    "name": "Bloodmoon Crystals",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gems/SkillGemTriggeredBloodNovaFromLifeFlask": {
+    "name": "Blood Nova",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gems/SkillGemTriggeredBoneShrapnelOnPin": {
+    "name": "Bone Shrapnel",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gems/SkillGemTriggeredBuriedBladeFromFrenzyCharge": {
+    "name": "Buried Blade",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gems/SkillGemTriggeredCraterFromEnduranceCharge": {
+    "name": "Crater",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gems/SkillGemTriggeredElementalDischargeOnConsumeIgnite": {
+    "name": "Elemental Discharge",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gems/SkillGemTriggeredFleshChunksOnKill": {
+    "name": "Flesh Chunks",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gems/SkillGemTriggeredIceFragmentsOnHit": {
+    "name": "Ice Fragments",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gems/SkillGemTriggeredImpalingBladeOnStun": {
+    "name": "Impaling Blade",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gems/SkillGemTriggeredMoonbeamFromPowerCharge": {
+    "name": "Moonbeams",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gems/SkillGemTriggeredSandDiskBloodGround": {
+    "name": "Blood Pool",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gems/SkillGemTriggeredSkitteringStoneOnSlam": {
+    "name": "Skittering Stone",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gems/SkillGemTriggeredThunderousImpact": {
+    "name": "Thunderous Impact",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gems/SkillGemTriggeredToxicPustuleOnPoison": {
+    "name": "Toxic Pustules",
     "gemType": "active"
   },
   "Metadata/Items/Gems/SkillGemTripleSlash": {
@@ -3483,6 +4311,14 @@
     "name": "His Vile Intrusion",
     "gemType": "active"
   },
+  "Metadata/Items/Gems/SkillGemViperStrike": {
+    "name": "Viper Strike",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gems/SkillGemVipersBite": {
+    "name": "Viper's Bite",
+    "gemType": "active"
+  },
   "Metadata/Items/Gems/SkillGemVolatileDead": {
     "name": "Volatile Dead",
     "gemType": "active"
@@ -3515,16 +4351,44 @@
     "name": "Wardbound Minions",
     "gemType": "active"
   },
+  "Metadata/Items/Gems/SkillGemWarmth": {
+    "name": "Warmth",
+    "gemType": "active"
+  },
   "Metadata/Items/Gems/SkillGemWaveOfFrost": {
     "name": "Wave of Frost",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gems/SkillGemWeaponmasterTriggeredBladePillar": {
+    "name": "Blades of the Blackguard",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gems/SkillGemWeaverTrap": {
+    "name": "Weaver's Trap",
+    "gemType": "spirit"
+  },
+  "Metadata/Items/Gems/SkillGemWerewolfPack": {
+    "name": "Werewolf Pack",
     "gemType": "active"
   },
   "Metadata/Items/Gems/SkillGemWhirlingAssault": {
     "name": "Whirling Assault",
     "gemType": "active"
   },
+  "Metadata/Items/Gems/SkillGemWhirlingBlades": {
+    "name": "Whirling Blades",
+    "gemType": "active"
+  },
   "Metadata/Items/Gems/SkillGemWhirlingSlash": {
     "name": "Whirling Slash",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gems/SkillGemWhispersOfTheDamned": {
+    "name": "Whispers of the Damned",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gems/SkillGemWindBladeAttack": {
+    "name": "[DNT-UNUSED] WindBladeAttack",
     "gemType": "active"
   },
   "Metadata/Items/Gems/SkillGemWindBlast": {
@@ -3547,20 +4411,36 @@
     "name": "Pounce",
     "gemType": "spirit"
   },
+  "Metadata/Items/Gems/SkillGemWorldcutter": {
+    "name": "Worldcutter",
+    "gemType": "active"
+  },
   "Metadata/Items/Gems/SupportEnervation": {
     "name": "Enervation",
     "gemType": "support"
   },
   "Metadata/Items/Gems/SupportGemAcceleration": {
-    "name": "Projectile Acceleration I",
+    "name": "Projectile Acceleration",
     "gemType": "support"
   },
   "Metadata/Items/Gems/SupportGemAccelerationThree": {
-    "name": "Projectile Acceleration III",
+    "name": "Ballistics",
     "gemType": "support"
   },
   "Metadata/Items/Gems/SupportGemAccelerationTwo": {
-    "name": "Projectile Acceleration II",
+    "name": "Phasing",
+    "gemType": "support"
+  },
+  "Metadata/Items/Gems/SupportGemAdditionalMaximumStage": {
+    "name": "[DNT] Additional Maximum Stage Support",
+    "gemType": "support"
+  },
+  "Metadata/Items/Gems/SupportGemAdditionalRemnant": {
+    "name": "Abundant Remnants I",
+    "gemType": "support"
+  },
+  "Metadata/Items/Gems/SupportGemAdditionalRemnantTwo": {
+    "name": "Abundant Remnants II",
     "gemType": "support"
   },
   "Metadata/Items/Gems/SupportGemAftershock": {
@@ -3584,7 +4464,15 @@
     "gemType": "support"
   },
   "Metadata/Items/Gems/SupportGemAmbush": {
-    "name": "Ambush",
+    "name": "Find Weakness",
+    "gemType": "support"
+  },
+  "Metadata/Items/Gems/SupportGemAmplification": {
+    "name": "Amplification",
+    "gemType": "support"
+  },
+  "Metadata/Items/Gems/SupportGemAncestralAdvantage": {
+    "name": "Ancestral Advantage",
     "gemType": "support"
   },
   "Metadata/Items/Gems/SupportGemArcaneSurge": {
@@ -3596,7 +4484,7 @@
     "gemType": "support"
   },
   "Metadata/Items/Gems/SupportGemArcaneTempoThree": {
-    "name": "Rapid Casting III",
+    "name": "Shifting Rapid Casting",
     "gemType": "support"
   },
   "Metadata/Items/Gems/SupportGemArcaneTempoTwo": {
@@ -3605,6 +4493,14 @@
   },
   "Metadata/Items/Gems/SupportGemAtaluiBloodletting": {
     "name": "Atalui's Bloodletting",
+    "gemType": "support"
+  },
+  "Metadata/Items/Gems/SupportGemAtmosphericMana": {
+    "name": "Atmospheric Mana",
+    "gemType": "support"
+  },
+  "Metadata/Items/Gems/SupportGemBeguilingShades": {
+    "name": "Beguiling Shades",
     "gemType": "support"
   },
   "Metadata/Items/Gems/SupportGemBehead": {
@@ -3627,16 +4523,28 @@
     "name": "Biting Frost II",
     "gemType": "support"
   },
+  "Metadata/Items/Gems/SupportGemBladeEruption": {
+    "name": "Blade Eruption",
+    "gemType": "support"
+  },
   "Metadata/Items/Gems/SupportGemBlazingCritical": {
     "name": "Blazing Critical",
     "gemType": "support"
   },
   "Metadata/Items/Gems/SupportGemBlind": {
-    "name": "Blind I",
+    "name": "Surprise Attack",
     "gemType": "support"
   },
   "Metadata/Items/Gems/SupportGemBlindTwo": {
-    "name": "Blind II",
+    "name": "Blinding Potency",
+    "gemType": "support"
+  },
+  "Metadata/Items/Gems/SupportGemBloodRage": {
+    "name": "Bloodthirst",
+    "gemType": "support"
+  },
+  "Metadata/Items/Gems/SupportGemBloodReave": {
+    "name": "Blood Reave",
     "gemType": "support"
   },
   "Metadata/Items/Gems/SupportGemBloodlust": {
@@ -3648,7 +4556,7 @@
     "gemType": "support"
   },
   "Metadata/Items/Gems/SupportGemBounty": {
-    "name": "Bounty I",
+    "name": "Bounty",
     "gemType": "support"
   },
   "Metadata/Items/Gems/SupportGemBountyTwo": {
@@ -3657,6 +4565,10 @@
   },
   "Metadata/Items/Gems/SupportGemBreakPosture": {
     "name": "Break Posture",
+    "gemType": "support"
+  },
+  "Metadata/Items/Gems/SupportGemBreakingPin": {
+    "name": "Breaking Pin",
     "gemType": "support"
   },
   "Metadata/Items/Gems/SupportGemBrittleArmour": {
@@ -3668,7 +4580,7 @@
     "gemType": "support"
   },
   "Metadata/Items/Gems/SupportGemBrutalityThree": {
-    "name": "Brutality III",
+    "name": "Pure Brutality",
     "gemType": "support"
   },
   "Metadata/Items/Gems/SupportGemBrutalityTwo": {
@@ -3695,6 +4607,10 @@
     "name": "Bursting Plague",
     "gemType": "support"
   },
+  "Metadata/Items/Gems/SupportGemCalculatedTraps": {
+    "name": "Calculated Traps",
+    "gemType": "support"
+  },
   "Metadata/Items/Gems/SupportGemCannibalism": {
     "name": "Cannibalism I",
     "gemType": "support"
@@ -3709,6 +4625,10 @@
   },
   "Metadata/Items/Gems/SupportGemChain": {
     "name": "Chain I",
+    "gemType": "support"
+  },
+  "Metadata/Items/Gems/SupportGemChainReaction": {
+    "name": "Chain Reaction",
     "gemType": "support"
   },
   "Metadata/Items/Gems/SupportGemChainThree": {
@@ -3743,12 +4663,20 @@
     "name": "Clarity II",
     "gemType": "support"
   },
+  "Metadata/Items/Gems/SupportGemCleavingStance": {
+    "name": "Cleaving Stance",
+    "gemType": "support"
+  },
   "Metadata/Items/Gems/SupportGemCloseCombat": {
     "name": "Close Combat I",
     "gemType": "support"
   },
   "Metadata/Items/Gems/SupportGemCloseCombatTwo": {
     "name": "Close Combat II",
+    "gemType": "support"
+  },
+  "Metadata/Items/Gems/SupportGemCloudOfVipers": {
+    "name": "Cloud Of Vipers",
     "gemType": "support"
   },
   "Metadata/Items/Gems/SupportGemColdExposure": {
@@ -3764,7 +4692,7 @@
     "gemType": "support"
   },
   "Metadata/Items/Gems/SupportGemColdPenetration": {
-    "name": "Cold Penetration",
+    "name": "Elemental Penetration",
     "gemType": "support"
   },
   "Metadata/Items/Gems/SupportGemComboFinisher": {
@@ -3773,6 +4701,10 @@
   },
   "Metadata/Items/Gems/SupportGemComboFinisherTwo": {
     "name": "Combo Finisher II",
+    "gemType": "support"
+  },
+  "Metadata/Items/Gems/SupportGemCombustion": {
+    "name": "Combustion",
     "gemType": "support"
   },
   "Metadata/Items/Gems/SupportGemComorbidity": {
@@ -3820,7 +4752,7 @@
     "gemType": "support"
   },
   "Metadata/Items/Gems/SupportGemCoursingCurrent": {
-    "name": "Shock Conduction",
+    "name": "Shock Conduction I",
     "gemType": "support"
   },
   "Metadata/Items/Gems/SupportGemCoursingCurrentTwo": {
@@ -3836,11 +4768,15 @@
     "gemType": "support"
   },
   "Metadata/Items/Gems/SupportGemCrescendoThree": {
-    "name": "Crescendo III",
+    "name": "Ancestral Crescendo",
     "gemType": "support"
   },
   "Metadata/Items/Gems/SupportGemCrescendoTwo": {
     "name": "Crescendo II",
+    "gemType": "support"
+  },
+  "Metadata/Items/Gems/SupportGemDarkTorture": {
+    "name": "Dark Torture",
     "gemType": "support"
   },
   "Metadata/Items/Gems/SupportGemDeadlyCurrent": {
@@ -3859,12 +4795,16 @@
     "name": "Deadly Poison II",
     "gemType": "support"
   },
+  "Metadata/Items/Gems/SupportGemDecay": {
+    "name": "Decay",
+    "gemType": "support"
+  },
   "Metadata/Items/Gems/SupportGemDeceleration": {
-    "name": "Projectile Deceleration I",
+    "name": "Heavy Projectiles I",
     "gemType": "support"
   },
   "Metadata/Items/Gems/SupportGemDecelerationTwo": {
-    "name": "Projectile Deceleration II",
+    "name": "Heavy Projectiles II",
     "gemType": "support"
   },
   "Metadata/Items/Gems/SupportGemDeepCuts": {
@@ -3877,6 +4817,10 @@
   },
   "Metadata/Items/Gems/SupportGemDeepFreeze": {
     "name": "Deep Freeze",
+    "gemType": "support"
+  },
+  "Metadata/Items/Gems/SupportGemDefensiveStance": {
+    "name": "Defensive Stance",
     "gemType": "support"
   },
   "Metadata/Items/Gems/SupportGemDemolisher": {
@@ -3899,8 +4843,20 @@
     "name": "Daze",
     "gemType": "support"
   },
+  "Metadata/Items/Gems/SupportGemDismember": {
+    "name": "Dismember I",
+    "gemType": "support"
+  },
+  "Metadata/Items/Gems/SupportGemDismemberTwo": {
+    "name": "Dismember II",
+    "gemType": "support"
+  },
   "Metadata/Items/Gems/SupportGemDrainAilments": {
     "name": "Drain Ailments",
+    "gemType": "support"
+  },
+  "Metadata/Items/Gems/SupportGemDurabilityTwo": {
+    "name": "Durability II",
     "gemType": "support"
   },
   "Metadata/Items/Gems/SupportGemEchoingCry": {
@@ -3927,12 +4883,20 @@
     "name": "Elemental Focus",
     "gemType": "support"
   },
+  "Metadata/Items/Gems/SupportGemElementalPenetration": {
+    "name": "Elemental Penetration",
+    "gemType": "support"
+  },
+  "Metadata/Items/Gems/SupportGemEmpowerForBlades": {
+    "name": "[DNT] Empower For Blades Support",
+    "gemType": "support"
+  },
   "Metadata/Items/Gems/SupportGemEmpoweredSparks": {
-    "name": "Empowered Sparks I",
+    "name": "Charged Sparks",
     "gemType": "support"
   },
   "Metadata/Items/Gems/SupportGemEmpoweredSparksTwo": {
-    "name": "Empowered Sparks II",
+    "name": "Polar Sparks",
     "gemType": "support"
   },
   "Metadata/Items/Gems/SupportGemEncumbrance": {
@@ -3967,6 +4931,14 @@
     "name": "Eonyr's Thunder",
     "gemType": "support"
   },
+  "Metadata/Items/Gems/SupportGemErodingSands": {
+    "name": "Eroding Sands",
+    "gemType": "support"
+  },
+  "Metadata/Items/Gems/SupportGemEscalatingTotems": {
+    "name": "Escalating Totems",
+    "gemType": "support"
+  },
   "Metadata/Items/Gems/SupportGemEssenceHarvest": {
     "name": "Essence Harvest",
     "gemType": "support"
@@ -3976,7 +4948,7 @@
     "gemType": "support"
   },
   "Metadata/Items/Gems/SupportGemEternalFlameThree": {
-    "name": "Eternal Flame III",
+    "name": "Inferno",
     "gemType": "support"
   },
   "Metadata/Items/Gems/SupportGemEternalFlameTwo": {
@@ -3985,6 +4957,10 @@
   },
   "Metadata/Items/Gems/SupportGemEternalMark": {
     "name": "Eternal Mark",
+    "gemType": "support"
+  },
+  "Metadata/Items/Gems/SupportGemExcision": {
+    "name": "Excision",
     "gemType": "support"
   },
   "Metadata/Items/Gems/SupportGemExecute": {
@@ -4012,7 +4988,11 @@
     "gemType": "support"
   },
   "Metadata/Items/Gems/SupportGemExplosiveGrowthTwo": {
-    "name": "Accelerated Growth II",
+    "name": "Malignant Growth",
+    "gemType": "support"
+  },
+  "Metadata/Items/Gems/SupportGemExplosiveRetreat": {
+    "name": "Explosive Retreat",
     "gemType": "support"
   },
   "Metadata/Items/Gems/SupportGemExposingCry": {
@@ -4020,7 +5000,7 @@
     "gemType": "support"
   },
   "Metadata/Items/Gems/SupportGemFanTheFlames": {
-    "name": "Fan The Flames",
+    "name": "Fan The Flames I",
     "gemType": "support"
   },
   "Metadata/Items/Gems/SupportGemFanTheFlamesTwo": {
@@ -4047,6 +5027,10 @@
     "name": "Fiery Death",
     "gemType": "support"
   },
+  "Metadata/Items/Gems/SupportGemFireAncestralBoost": {
+    "name": "Ancestral Inferno",
+    "gemType": "support"
+  },
   "Metadata/Items/Gems/SupportGemFireExposure": {
     "name": "Fire Exposure",
     "gemType": "support"
@@ -4060,7 +5044,7 @@
     "gemType": "support"
   },
   "Metadata/Items/Gems/SupportGemFirePenetration": {
-    "name": "Fire Penetration I",
+    "name": "Elemental Penetration",
     "gemType": "support"
   },
   "Metadata/Items/Gems/SupportGemFirePenetrationTwo": {
@@ -4081,6 +5065,10 @@
   },
   "Metadata/Items/Gems/SupportGemFistOfWarTwo": {
     "name": "Fist of War II",
+    "gemType": "support"
+  },
+  "Metadata/Items/Gems/SupportGemFontofAnger": {
+    "name": "Font of Anger",
     "gemType": "support"
   },
   "Metadata/Items/Gems/SupportGemFontofBlood": {
@@ -4107,6 +5095,10 @@
     "name": "Fortress II",
     "gemType": "support"
   },
+  "Metadata/Items/Gems/SupportGemFrenzyOnDismember": {
+    "name": "Frenzied Slicing",
+    "gemType": "support"
+  },
   "Metadata/Items/Gems/SupportGemFrostNexus": {
     "name": "Frost Nexus",
     "gemType": "support"
@@ -4123,12 +5115,36 @@
     "name": "Fusillade",
     "gemType": "support"
   },
+  "Metadata/Items/Gems/SupportGemGalvanisingBlades": {
+    "name": "Galvanising Blades I",
+    "gemType": "support"
+  },
+  "Metadata/Items/Gems/SupportGemGalvanisingBladesTwo": {
+    "name": "Galvanising Blades II",
+    "gemType": "support"
+  },
   "Metadata/Items/Gems/SupportGemGlaciation": {
     "name": "Freeze",
     "gemType": "support"
   },
+  "Metadata/Items/Gems/SupportGemGloriousCarnage": {
+    "name": "Glorious Carnage",
+    "gemType": "support"
+  },
   "Metadata/Items/Gems/SupportGemGorge": {
     "name": "Gorge",
+    "gemType": "support"
+  },
+  "Metadata/Items/Gems/SupportGemGouge": {
+    "name": "Gouge",
+    "gemType": "support"
+  },
+  "Metadata/Items/Gems/SupportGemGreatwolfsBane": {
+    "name": "Greatwolf's Bane",
+    "gemType": "support"
+  },
+  "Metadata/Items/Gems/SupportGemGrowingStorms": {
+    "name": "Growing Storm",
     "gemType": "support"
   },
   "Metadata/Items/Gems/SupportGemHealingRunes": {
@@ -4159,6 +5175,10 @@
     "name": "Hourglass",
     "gemType": "support"
   },
+  "Metadata/Items/Gems/SupportGemHyrrisDraw": {
+    "name": "Hyrri's Draw",
+    "gemType": "support"
+  },
   "Metadata/Items/Gems/SupportGemIceBite": {
     "name": "Ice Bite I",
     "gemType": "support"
@@ -4187,16 +5207,36 @@
     "name": "Impact Shockwave",
     "gemType": "support"
   },
+  "Metadata/Items/Gems/SupportGemImpalingBlade": {
+    "name": "Impaling Blade I",
+    "gemType": "support"
+  },
+  "Metadata/Items/Gems/SupportGemImpalingBladeThree": {
+    "name": "Impaling Blade III",
+    "gemType": "support"
+  },
+  "Metadata/Items/Gems/SupportGemImpalingBladeTwo": {
+    "name": "Impaling Blade II",
+    "gemType": "support"
+  },
   "Metadata/Items/Gems/SupportGemImpendingDoom": {
     "name": "Impending Doom",
     "gemType": "support"
   },
+  "Metadata/Items/Gems/SupportGemImpendingDoomTwo": {
+    "name": "Imminent Doom",
+    "gemType": "support"
+  },
   "Metadata/Items/Gems/SupportGemInevitableCritical": {
-    "name": "Inexorable Critical I",
+    "name": "Inexorable Critical",
     "gemType": "support"
   },
   "Metadata/Items/Gems/SupportGemInevitableCriticalTwo": {
-    "name": "Inexorable Critical II",
+    "name": "Avowed Inexorable Critical",
+    "gemType": "support"
+  },
+  "Metadata/Items/Gems/SupportGemInfernalEmpowerment": {
+    "name": "Infernal Empowerment",
     "gemType": "support"
   },
   "Metadata/Items/Gems/SupportGemInfernalLegion": {
@@ -4223,6 +5263,10 @@
     "name": "Cooldown Recovery II",
     "gemType": "support"
   },
+  "Metadata/Items/Gems/SupportGemInnerRage": {
+    "name": "Inner Rage",
+    "gemType": "support"
+  },
   "Metadata/Items/Gems/SupportGemInspiration": {
     "name": "Efficiency I",
     "gemType": "support"
@@ -4236,11 +5280,11 @@
     "gemType": "support"
   },
   "Metadata/Items/Gems/SupportGemJaggedGround": {
-    "name": "Jagged Ground I",
+    "name": "Jagged Ground",
     "gemType": "support"
   },
   "Metadata/Items/Gems/SupportGemJaggedGroundTwo": {
-    "name": "Jagged Ground II",
+    "name": "Tectonic Ground",
     "gemType": "support"
   },
   "Metadata/Items/Gems/SupportGemLacerate": {
@@ -4300,7 +5344,11 @@
     "gemType": "support"
   },
   "Metadata/Items/Gems/SupportGemLightningPenetration": {
-    "name": "Lightning Penetration",
+    "name": "Elemental Penetration",
+    "gemType": "support"
+  },
+  "Metadata/Items/Gems/SupportGemLineageViridisLead": {
+    "name": "Viridi's Lead",
     "gemType": "support"
   },
   "Metadata/Items/Gems/SupportGemLockdown": {
@@ -4313,6 +5361,14 @@
   },
   "Metadata/Items/Gems/SupportGemLongshotTwo": {
     "name": "Longshot II",
+    "gemType": "support"
+  },
+  "Metadata/Items/Gems/SupportGemLunarBombardment": {
+    "name": "Lunar Bombardment",
+    "gemType": "support"
+  },
+  "Metadata/Items/Gems/SupportGemMaelstromOfBlades": {
+    "name": "[DNT-UNUSED] Maelstrom Of Blades Support",
     "gemType": "support"
   },
   "Metadata/Items/Gems/SupportGemMagnifiedEffect": {
@@ -4335,8 +5391,12 @@
     "name": "Mana Flare",
     "gemType": "support"
   },
+  "Metadata/Items/Gems/SupportGemManaFlareTwo": {
+    "name": "Mana Burst",
+    "gemType": "support"
+  },
   "Metadata/Items/Gems/SupportGemMarkOfSiphoning": {
-    "name": "Mark of Siphoning",
+    "name": "Mark of Siphoning I",
     "gemType": "support"
   },
   "Metadata/Items/Gems/SupportGemMarkOfSiphoningTwo": {
@@ -4348,7 +5408,7 @@
     "gemType": "support"
   },
   "Metadata/Items/Gems/SupportGemMartialTempoThree": {
-    "name": "Rapid Attacks III",
+    "name": "Frantic Rapid Attacks",
     "gemType": "support"
   },
   "Metadata/Items/Gems/SupportGemMartialTempoTwo": {
@@ -4383,6 +5443,10 @@
     "name": "Momentum",
     "gemType": "support"
   },
+  "Metadata/Items/Gems/SupportGemMultitrap": {
+    "name": "Multitrap",
+    "gemType": "support"
+  },
   "Metadata/Items/Gems/SupportGemMurderousIntent": {
     "name": "Murderous Intent",
     "gemType": "support"
@@ -4391,12 +5455,16 @@
     "name": "Neural Overload",
     "gemType": "support"
   },
+  "Metadata/Items/Gems/SupportGemNgamahusFire": {
+    "name": "Ngamahu's Fire",
+    "gemType": "support"
+  },
   "Metadata/Items/Gems/SupportGemNovaProjectiles": {
-    "name": "Nova Projectiles I",
+    "name": "Nova Projectiles",
     "gemType": "support"
   },
   "Metadata/Items/Gems/SupportGemNovaProjectilesTwo": {
-    "name": "Nova Projectiles II",
+    "name": "Burst Nova",
     "gemType": "support"
   },
   "Metadata/Items/Gems/SupportGemOisinsOath": {
@@ -4405,6 +5473,14 @@
   },
   "Metadata/Items/Gems/SupportGemOlrothsHubris": {
     "name": "Olroth's Hubris",
+    "gemType": "support"
+  },
+  "Metadata/Items/Gems/SupportGemOpenWound": {
+    "name": "Open Wound",
+    "gemType": "support"
+  },
+  "Metadata/Items/Gems/SupportGemOpenWoundTwo": {
+    "name": "Open Wound II",
     "gemType": "support"
   },
   "Metadata/Items/Gems/SupportGemOpeningMove": {
@@ -4423,8 +5499,12 @@
     "name": "Overabundance II",
     "gemType": "support"
   },
+  "Metadata/Items/Gems/SupportGemOverchannel": {
+    "name": "Overchannel",
+    "gemType": "support"
+  },
   "Metadata/Items/Gems/SupportGemOvercharge": {
-    "name": "Overcharge",
+    "name": "Overamplification",
     "gemType": "support"
   },
   "Metadata/Items/Gems/SupportGemOverpower": {
@@ -4432,11 +5512,15 @@
     "gemType": "support"
   },
   "Metadata/Items/Gems/SupportGemOverpowerThree": {
-    "name": "Stun III",
+    "name": "Relentless Stun",
     "gemType": "support"
   },
   "Metadata/Items/Gems/SupportGemOverpowerTwo": {
     "name": "Stun II",
+    "gemType": "support"
+  },
+  "Metadata/Items/Gems/SupportGemOverpoweringFury": {
+    "name": "Overpowering Fury",
     "gemType": "support"
   },
   "Metadata/Items/Gems/SupportGemPerpetualCharge": {
@@ -4472,7 +5556,7 @@
     "gemType": "support"
   },
   "Metadata/Items/Gems/SupportGemPin": {
-    "name": "Pin I",
+    "name": "Pin",
     "gemType": "support"
   },
   "Metadata/Items/Gems/SupportGemPinThree": {
@@ -4483,12 +5567,20 @@
     "name": "Pin II",
     "gemType": "support"
   },
+  "Metadata/Items/Gems/SupportGemPinned": {
+    "name": "Pinned",
+    "gemType": "support"
+  },
   "Metadata/Items/Gems/SupportGemPinpointCritical": {
     "name": "Pinpoint Critical",
     "gemType": "support"
   },
+  "Metadata/Items/Gems/SupportGemPlannedFuse": {
+    "name": "Planned Fuse",
+    "gemType": "support"
+  },
   "Metadata/Items/Gems/SupportGemPracticalMagic": {
-    "name": "Practical Magic I",
+    "name": "Practical Magic",
     "gemType": "support"
   },
   "Metadata/Items/Gems/SupportGemPracticalMagicTwo": {
@@ -4512,7 +5604,7 @@
     "gemType": "support"
   },
   "Metadata/Items/Gems/SupportGemPrimalArmamentThree": {
-    "name": "Elemental Armament III",
+    "name": "Elemental Confluence",
     "gemType": "support"
   },
   "Metadata/Items/Gems/SupportGemPrimalArmamentTwo": {
@@ -4525,6 +5617,22 @@
   },
   "Metadata/Items/Gems/SupportGemProfusionTwo": {
     "name": "Charge Profusion II",
+    "gemType": "support"
+  },
+  "Metadata/Items/Gems/SupportGemProlongedElectrocution": {
+    "name": "Prolonged Electrocution",
+    "gemType": "support"
+  },
+  "Metadata/Items/Gems/SupportGemPuppetMaster": {
+    "name": "Puppet Master I",
+    "gemType": "support"
+  },
+  "Metadata/Items/Gems/SupportGemPuppetMasterTwo": {
+    "name": "Puppet Master II",
+    "gemType": "support"
+  },
+  "Metadata/Items/Gems/SupportGemQuench": {
+    "name": "Quench",
     "gemType": "support"
   },
   "Metadata/Items/Gems/SupportGemRage": {
@@ -4541,6 +5649,18 @@
   },
   "Metadata/Items/Gems/SupportGemRendingApex": {
     "name": "Rending Apex",
+    "gemType": "support"
+  },
+  "Metadata/Items/Gems/SupportGemReprieve": {
+    "name": "Reprieve",
+    "gemType": "support"
+  },
+  "Metadata/Items/Gems/SupportGemResilientShades": {
+    "name": "Resilient Shades I",
+    "gemType": "support"
+  },
+  "Metadata/Items/Gems/SupportGemResilientShadesTwo": {
+    "name": "Resilient Shades II",
     "gemType": "support"
   },
   "Metadata/Items/Gems/SupportGemRisingTempest": {
@@ -4563,6 +5683,14 @@
     "name": "Ruthless",
     "gemType": "support"
   },
+  "Metadata/Items/Gems/SupportGemSandCoated": {
+    "name": "Sand and Death",
+    "gemType": "support"
+  },
+  "Metadata/Items/Gems/SupportGemSandstorm": {
+    "name": "Sandstorm",
+    "gemType": "support"
+  },
   "Metadata/Items/Gems/SupportGemScattershot": {
     "name": "Multishot I",
     "gemType": "support"
@@ -4577,6 +5705,10 @@
   },
   "Metadata/Items/Gems/SupportGemSearingFlame": {
     "name": "Searing Flame I",
+    "gemType": "support"
+  },
+  "Metadata/Items/Gems/SupportGemSearingFlameThree": {
+    "name": "Searing Flame III",
     "gemType": "support"
   },
   "Metadata/Items/Gems/SupportGemSearingFlameTwo": {
@@ -4595,12 +5727,44 @@
     "name": "Second Wind II",
     "gemType": "support"
   },
+  "Metadata/Items/Gems/SupportGemSevirasDevotion": {
+    "name": "Sevira's Devotion",
+    "gemType": "support"
+  },
+  "Metadata/Items/Gems/SupportGemSevirasMalice": {
+    "name": "Sevira's Malice",
+    "gemType": "support"
+  },
+  "Metadata/Items/Gems/SupportGemSharpenedBlades": {
+    "name": "Sharpened Blades",
+    "gemType": "support"
+  },
+  "Metadata/Items/Gems/SupportGemShatteringParry": {
+    "name": "Shattering Parry",
+    "gemType": "support"
+  },
   "Metadata/Items/Gems/SupportGemShockSiphon": {
     "name": "Shock Siphon",
     "gemType": "support"
   },
+  "Metadata/Items/Gems/SupportGemSilasHunger": {
+    "name": "Silas' Hunger",
+    "gemType": "support"
+  },
+  "Metadata/Items/Gems/SupportGemSittingDuck": {
+    "name": "Sitting Duck",
+    "gemType": "support"
+  },
+  "Metadata/Items/Gems/SupportGemSkitterbots": {
+    "name": "Skitterbots",
+    "gemType": "support"
+  },
   "Metadata/Items/Gems/SupportGemSlamAftershocks": {
     "name": "Tectonic Slams",
+    "gemType": "support"
+  },
+  "Metadata/Items/Gems/SupportGemSoleraisSpite": {
+    "name": "Solerai's Spite",
     "gemType": "support"
   },
   "Metadata/Items/Gems/SupportGemSoulDrain": {
@@ -4609,6 +5773,14 @@
   },
   "Metadata/Items/Gems/SupportGemSoulThief": {
     "name": "Mana Leech",
+    "gemType": "support"
+  },
+  "Metadata/Items/Gems/SupportGemSpectralStaggershot": {
+    "name": "Spectral Staggershot",
+    "gemType": "support"
+  },
+  "Metadata/Items/Gems/SupportGemSpectralTwinshot": {
+    "name": "Spectral Twinshot",
     "gemType": "support"
   },
   "Metadata/Items/Gems/SupportGemSpellEcho": {
@@ -4620,7 +5792,7 @@
     "gemType": "support"
   },
   "Metadata/Items/Gems/SupportGemSplinter": {
-    "name": "Armour Break I",
+    "name": "Armour Break",
     "gemType": "support"
   },
   "Metadata/Items/Gems/SupportGemSplinterThree": {
@@ -4639,12 +5811,16 @@
     "name": "Stormfire",
     "gemType": "support"
   },
+  "Metadata/Items/Gems/SupportGemStunforged": {
+    "name": "Stunforged",
+    "gemType": "support"
+  },
   "Metadata/Items/Gems/SupportGemSupercritical": {
     "name": "Supercritical",
     "gemType": "support"
   },
   "Metadata/Items/Gems/SupportGemThrillOfTheKill": {
-    "name": "Thrill of the Kill",
+    "name": "Thrill of the Kill I",
     "gemType": "support"
   },
   "Metadata/Items/Gems/SupportGemThrillOfTheKillTwo": {
@@ -4695,12 +5871,24 @@
     "name": "Unleash",
     "gemType": "support"
   },
+  "Metadata/Items/Gems/SupportGemUnstableGround": {
+    "name": "Unstable Ground",
+    "gemType": "support"
+  },
   "Metadata/Items/Gems/SupportGemUruksSmelting": {
     "name": "Uruk's Smelting",
     "gemType": "support"
   },
+  "Metadata/Items/Gems/SupportGemVampirism": {
+    "name": "Vampirism",
+    "gemType": "support"
+  },
   "Metadata/Items/Gems/SupportGemVilentasPropulsion": {
     "name": "Vilenta's Propulsion",
+    "gemType": "support"
+  },
+  "Metadata/Items/Gems/SupportGemViridisFang": {
+    "name": "[DNT] Viridi's Fang",
     "gemType": "support"
   },
   "Metadata/Items/Gems/SupportGemVitality": {
@@ -4711,8 +5899,16 @@
     "name": "Vitality II",
     "gemType": "support"
   },
+  "Metadata/Items/Gems/SupportGemVolatileShades": {
+    "name": "Volatile Shades",
+    "gemType": "support"
+  },
   "Metadata/Items/Gems/SupportGemWildfire": {
     "name": "Wildfire",
+    "gemType": "support"
+  },
+  "Metadata/Items/Gems/SupportGemWindBlades": {
+    "name": "Wind Blades",
     "gemType": "support"
   },
   "Metadata/Items/Gems/SupportGemWindWave": {
@@ -4751,7 +5947,15 @@
     "name": "Herald of Thunder",
     "gemType": "active"
   },
+  "Metadata/Items/Gems/UniqueSkillGemRendingDash": {
+    "name": "Rending Dash",
+    "gemType": "active"
+  },
   "Metadata/Items/Gems/UniqueSkillGemWitheringPresence": {
+    "name": "Withering Presence",
+    "gemType": "active"
+  },
+  "Metadata/Items/Gems/UniqueSkillGemWitheringPresence2": {
     "name": "Withering Presence",
     "gemType": "active"
   },

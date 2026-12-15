@@ -30,7 +30,7 @@
     "visual_identity_id": "FourUniqueBodyStr6"
   },
   "6": {
-    "name": "Kingsguard",
+    "name": "The Biting Gale",
     "item_class": "Body Armour",
     "visual_identity_id": "FourUniqueBodyStr7"
   },
@@ -200,7 +200,7 @@
     "visual_identity_id": "FourUniqueBodyDexInt3"
   },
   "40": {
-    "name": "The Dancing Mirage",
+    "name": "Vow of Naoma",
     "item_class": "Body Armour",
     "visual_identity_id": "FourUniqueBodyDexInt4"
   },
@@ -210,7 +210,7 @@
     "visual_identity_id": "FourUniqueBodyDexInt5"
   },
   "42": {
-    "name": "Horns of Bynden",
+    "name": "Horns of Brynden",
     "item_class": "Helmet",
     "visual_identity_id": "FourUniqueHelmetStr1a"
   },
@@ -465,7 +465,7 @@
     "visual_identity_id": "FourUniqueGlovesStrDex3"
   },
   "93": {
-    "name": "Aerisvane's Wings",
+    "name": "Pledge of Absolution",
     "item_class": "Gloves",
     "visual_identity_id": "FourUniqueGlovesStrDex5"
   },
@@ -930,7 +930,7 @@
     "visual_identity_id": "FourUniqueBelt8_"
   },
   "186": {
-    "name": "Infernoclasp",
+    "name": "Molten Tenet",
     "item_class": "Belt",
     "visual_identity_id": "FourUniqueBelt9"
   },
@@ -2243,5 +2243,345 @@
     "name": "Mageblood",
     "item_class": "Belt",
     "visual_identity_id": "FourUniqueBelt24"
+  },
+  "449": {
+    "name": "Oro's Sacrifice",
+    "item_class": "Sword",
+    "visual_identity_id": "FourUniqueTwoHandSword12"
+  },
+  "450": {
+    "name": "Belmund's Bane",
+    "item_class": "Dagger",
+    "visual_identity_id": "FourUniqueDagger15_"
+  },
+  "451": {
+    "name": "Belmund's Bandolier",
+    "item_class": "Belt",
+    "visual_identity_id": "FourUniqueBelt26"
+  },
+  "452": {
+    "name": "Reins of the Lord",
+    "item_class": "Amulet",
+    "visual_identity_id": "FourUniqueAmulet26"
+  },
+  "453": {
+    "name": "Cradle of Blood",
+    "item_class": "Flask",
+    "visual_identity_id": "FourUniqueManaFlask3"
+  },
+  "454": {
+    "name": "Penance",
+    "item_class": "Crossbow",
+    "visual_identity_id": "FourUniqueCrossbow19"
+  },
+  "455": {
+    "name": "Sable Edge",
+    "item_class": "Sword",
+    "visual_identity_id": "FourUniqueTwoHandSword16_"
+  },
+  "456": {
+    "name": "Hiltless",
+    "item_class": "Sword",
+    "visual_identity_id": "FourUniqueTwoHandSword6"
+  },
+  "457": {
+    "name": "Makoto",
+    "item_class": "Sword",
+    "visual_identity_id": "FourUniqueTwoHandSword14_"
+  },
+  "458": {
+    "name": "Elysium",
+    "item_class": "Sword",
+    "visual_identity_id": "FourUniqueOneHandSword6_"
+  },
+  "459": {
+    "name": "Requiem",
+    "item_class": "Sword",
+    "visual_identity_id": "FourUniqueOneHandSword15"
+  },
+  "460": {
+    "name": "Pale Sovereign's Demand",
+    "item_class": "Jewel",
+    "visual_identity_id": "FourUniqueJewel19"
+  },
+  "461": {
+    "name": "Ervig's Cane",
+    "item_class": "Staff",
+    "visual_identity_id": "FourUniqueStaff4__"
+  },
+  "462": {
+    "name": "Echo of Kalandra",
+    "item_class": "Sword",
+    "visual_identity_id": "FourUniqueTwoHandSword17"
+  },
+  "463": {
+    "name": "Agnar",
+    "item_class": "Sword",
+    "visual_identity_id": "FourUniqueTwoHandSword3_"
+  },
+  "464": {
+    "name": "Redbeak",
+    "item_class": "Sword",
+    "visual_identity_id": "FourUniqueOneHandSword1a_"
+  },
+  "465": {
+    "name": "Bluetongue",
+    "item_class": "Sword",
+    "visual_identity_id": "FourUniqueOneHandSword1b"
+  },
+  "466": {
+    "name": "Greentusk",
+    "item_class": "Sword",
+    "visual_identity_id": "FourUniqueOneHandSword1c"
+  },
+  "467": {
+    "name": "Shattered Moon",
+    "item_class": "Wand",
+    "visual_identity_id": "FourUniqueWand9"
+  },
+  "468": {
+    "name": "Ashcaller",
+    "item_class": "Wand",
+    "visual_identity_id": "FourUniqueWand14_"
+  },
+  "469": {
+    "name": "Windripper",
+    "item_class": "Bow",
+    "visual_identity_id": "FourUniqueBow12"
+  },
+  "470": {
+    "name": "The Flame of Hope",
+    "item_class": "Bow",
+    "visual_identity_id": "FourUniqueBow15"
+  },
+  "471": {
+    "name": "Winter's Bite",
+    "item_class": "Dagger",
+    "visual_identity_id": "FourUniqueDagger1"
+  },
+  "472": {
+    "name": "Viper's Pledge",
+    "item_class": "Dagger",
+    "visual_identity_id": "FourUniqueDagger8"
+  },
+  "473": {
+    "name": "The Thaumic Draw",
+    "item_class": "Quiver",
+    "visual_identity_id": "FourUniqueQuiver15"
+  },
+  "474": {
+    "name": "Abyssus",
+    "item_class": "Helmet",
+    "visual_identity_id": "FourUniqueHelmetStr10_"
+  },
+  "475": {
+    "name": "The Wanderer",
+    "item_class": "Body Armour",
+    "visual_identity_id": "FourUniqueBodyDex17"
+  },
+  "476": {
+    "name": "Ancestral Arbalest",
+    "item_class": "Crossbow",
+    "visual_identity_id": "FourUniqueCrossbow10_"
+  },
+  "477": {
+    "name": "Daresso's Defiance",
+    "item_class": "Body Armour",
+    "visual_identity_id": "FourUniqueBodyStrDex10"
+  },
+  "478": {
+    "name": "The Honoured Dead",
+    "item_class": "Helmet",
+    "visual_identity_id": "FourUniqueHelmetStrDex6"
+  },
+  "479": {
+    "name": "Seven-League Step",
+    "item_class": "Boots",
+    "visual_identity_id": "FourUniqueBootsDex10"
+  },
+  "480": {
+    "name": "Stalwart Ode",
+    "item_class": "Shield",
+    "visual_identity_id": "FourUniqueShieldDex9"
+  },
+  "481": {
+    "name": "The Leviathan",
+    "item_class": "Body Armour",
+    "visual_identity_id": "FourUniqueBodyStr10"
+  },
+  "482": {
+    "name": "The Watcher in the Dark",
+    "item_class": "Staff",
+    "visual_identity_id": "FourUniqueStaff15"
+  },
+  "483": {
+    "name": "Death's Hand",
+    "item_class": "Sceptre",
+    "visual_identity_id": "FourUniqueSceptre8"
+  },
+  "484": {
+    "name": "Riptide",
+    "item_class": "Spear",
+    "visual_identity_id": "FourUniqueSpear10"
+  },
+  "485": {
+    "name": "Kaom's Roots",
+    "item_class": "Boots",
+    "visual_identity_id": "FourUniqueBootsStr7"
+  },
+  "486": {
+    "name": "Duskblight",
+    "item_class": "Boots",
+    "visual_identity_id": "FourUniqueBootsStrDex6"
+  },
+  "487": {
+    "name": "Hand of Weeping Black",
+    "item_class": "Sceptre",
+    "visual_identity_id": "FourUniqueSceptre16"
+  },
+  "488": {
+    "name": "Nighthowl",
+    "item_class": "Amulet",
+    "visual_identity_id": "FourUniqueAmulet11a"
+  },
+  "489": {
+    "name": "Dreadroar",
+    "item_class": "Amulet",
+    "visual_identity_id": "FourUniqueAmulet11b__"
+  },
+  "490": {
+    "name": "Fellflight",
+    "item_class": "Amulet",
+    "visual_identity_id": "FourUniqueAmulet11c"
+  },
+  "491": {
+    "name": "The Sands of Time",
+    "item_class": "Sceptre",
+    "visual_identity_id": "FourUniqueSceptre15"
+  },
+  "492": {
+    "name": "Hinekora's Will",
+    "item_class": "Amulet",
+    "visual_identity_id": "FourUniqueAmulet21b"
+  },
+  "493": {
+    "name": "Zalatl's Ire",
+    "item_class": "Talisman",
+    "visual_identity_id": "FourUniqueTalisman15_"
+  },
+  "494": {
+    "name": "Nightwalker",
+    "item_class": "Boots",
+    "visual_identity_id": "FourUniqueBootsDexInt1"
+  },
+  "495": {
+    "name": "Sorrowshroud",
+    "item_class": "Body Armour",
+    "visual_identity_id": "FourUniqueBodyDexInt8_"
+  },
+  "496": {
+    "name": "Fidelio",
+    "item_class": "Helmet",
+    "visual_identity_id": "FourUniqueHelmetDexInt7"
+  },
+  "497": {
+    "name": "Spinehail",
+    "item_class": "Quiver",
+    "visual_identity_id": "FourUniqueQuiver14"
+  },
+  "498": {
+    "name": "Screamcatcher",
+    "item_class": "Staff",
+    "visual_identity_id": "FourUniqueStaff21__"
+  },
+  "499": {
+    "name": "The Celestial Brace",
+    "item_class": "Gloves",
+    "visual_identity_id": "FourUniqueGlovesStr8"
+  },
+  "500": {
+    "name": "Siegebreaker",
+    "item_class": "Belt",
+    "visual_identity_id": "FourUniqueBelt11_"
+  },
+  "501": {
+    "name": "Aegis Aurora",
+    "item_class": "Shield",
+    "visual_identity_id": "FourUniqueShieldStrInt11"
+  },
+  "502": {
+    "name": "Edge of Confluence",
+    "item_class": "Sword",
+    "visual_identity_id": "FourUniqueTwoHandSword15"
+  },
+  "503": {
+    "name": "Grasp of Undeath",
+    "item_class": "Wand",
+    "visual_identity_id": "FourUniqueWand6"
+  },
+  "504": {
+    "name": "Gatecrasher",
+    "item_class": "Crossbow",
+    "visual_identity_id": "FourUniqueCrossbow3"
+  },
+  "505": {
+    "name": "Graveturn Bell",
+    "item_class": "Wand",
+    "visual_identity_id": "FourUniqueWand10"
+  },
+  "506": {
+    "name": "Bonemeld",
+    "item_class": "Amulet",
+    "visual_identity_id": "FourUniqueAmulet24"
+  },
+  "507": {
+    "name": "Dreamer's Benediction",
+    "item_class": "Gloves",
+    "visual_identity_id": "FourUniqueGlovesDexInt7_"
+  },
+  "508": {
+    "name": "Solerai's Radiance",
+    "item_class": "Belt",
+    "visual_identity_id": "FourUniqueBelt25__"
+  },
+  "509": {
+    "name": "Vile Communion",
+    "item_class": "Amulet",
+    "visual_identity_id": "FourUniqueAmulet25"
+  },
+  "510": {
+    "name": "The Hallowed Monarch",
+    "item_class": "Helmet",
+    "visual_identity_id": "FourUniqueHelmetStrInt10"
+  },
+  "511": {
+    "name": "Silver Wolves Heirloom",
+    "item_class": "Sword",
+    "visual_identity_id": "FourUniqueOneHandSword16"
+  },
+  "512": {
+    "name": "Ako's Answer",
+    "item_class": "Warstaff",
+    "visual_identity_id": "FourUniqueQuarterstaff8"
+  },
+  "513": {
+    "name": "Seske's Spoon",
+    "item_class": "Dagger",
+    "visual_identity_id": "FourUniqueDagger2"
+  },
+  "514": {
+    "name": "Benevolence",
+    "item_class": "Sword",
+    "visual_identity_id": "FourUniqueOneHandSword14"
+  },
+  "515": {
+    "name": "Torchoak Step",
+    "item_class": "Boots",
+    "visual_identity_id": "FourUniqueBootsStr6"
+  },
+  "516": {
+    "name": "Shiversting",
+    "item_class": "Sword",
+    "visual_identity_id": "FourUniqueTwoHandSword2"
   }
 }

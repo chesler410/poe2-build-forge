@@ -1,74 +1,74 @@
 [
   {
     "filename": "ascendancies.json",
-    "raw_size": 17172354,
-    "pruned_size": 2715,
+    "raw_size": 7438663,
+    "pruned_size": 2669,
     "reduction_pct": 100,
     "pruned": true,
-    "sha256": "ea1159ffcd1f4de5f480779b8a2a82ff227bfaf8725bf58e1e82d3cf053fe4af"
+    "sha256": "e04c3b357cf6e9928b3a7fbf6260220b1769f914f0ba3e64eea14aa058fd6127"
   },
   {
     "filename": "base_items.json",
-    "raw_size": 7842214,
-    "pruned_size": 960152,
-    "reduction_pct": 87.8,
+    "raw_size": 8855847,
+    "pruned_size": 1085007,
+    "reduction_pct": 87.7,
     "pruned": true,
-    "sha256": "c9b77dd6e1d2af0eed30eddbf8d7d70759594a4db512395c6cdcac71b8e0c7e6"
+    "sha256": "1f43f39469b6c2eb2cf064f9598abf5731781a97b9dc29e0fdc8789847590be2"
   },
   {
     "filename": "characters.json",
-    "raw_size": 7233,
+    "raw_size": 6985,
     "pruned_size": 1316,
-    "reduction_pct": 81.8,
+    "reduction_pct": 81.2,
     "pruned": true,
     "sha256": "9c4e9aeb5e6bdcf13a90cfa7b1deb40636734f5c007a1037b24dd84295b5d91d"
   },
   {
     "filename": "gem_labels.json",
-    "raw_size": 513395,
-    "pruned_size": 132418,
-    "reduction_pct": 74.2,
+    "raw_size": 685089,
+    "pruned_size": 164008,
+    "reduction_pct": 76.1,
     "pruned": true,
-    "sha256": "34ac625b9c1541f5214bb15885ea583c61da63b87647b9ebd05511c1371c01f2"
+    "sha256": "763b776534fbad60ff7d2ea36fc0d9490e758319eecab9bf6b2c33996d8b2a36"
   },
   {
     "filename": "item_classes.json",
-    "raw_size": 15850,
-    "pruned_size": 15850,
+    "raw_size": 16808,
+    "pruned_size": 16808,
     "reduction_pct": 0,
     "pruned": false,
-    "sha256": "eec6f2a4c3b53a26f6979a26e57c9ab7644f26b914e57c4d3a9f9768a1aed723"
+    "sha256": "6c7e99d0ea3888d9bb33a13d9ace5f98d5c06873aa71989544a7d1fda260e872"
   },
   {
     "filename": "passives_default.json",
-    "raw_size": 4797052,
-    "pruned_size": 937740,
-    "reduction_pct": 80.5,
+    "raw_size": 5110514,
+    "pruned_size": 1022628,
+    "reduction_pct": 80,
     "pruned": true,
-    "sha256": "0eb1895355980e32bf15be9cf63922f3b6edfd32522a5640bd7d47b4384a4b22"
+    "sha256": "c30fda50917142138cf901bcb623719d4e391e8be78e1e1deeafd67d180ffc28"
   },
   {
     "filename": "skill_gems.json",
-    "raw_size": 1357516,
-    "pruned_size": 129757,
-    "reduction_pct": 90.4,
+    "raw_size": 1748810,
+    "pruned_size": 163538,
+    "reduction_pct": 90.6,
     "pruned": true,
-    "sha256": "04cb6d079f08ee97aafcd6e2c2dc2a2e6aaec78f6e69c0049621ba2f40ba21b6"
+    "sha256": "78f5d3ef898f51ab410a99be247b8c9311dfae4db499bb518b04dd26250fcd2d"
   },
   {
     "filename": "tree.json",
-    "raw_size": 1910409,
-    "pruned_size": 1910409,
+    "raw_size": 2209552,
+    "pruned_size": 2209552,
     "reduction_pct": 0,
     "pruned": false,
-    "sha256": "f737d85016b834fcf56c961fd5fd93e1add172f01600fbf6d0f4f0a95e5af848"
+    "sha256": "90b866d0f76aff2c215da0384eb8c46f7cc2fd37c3663fea1e8b161c167a2a35"
   },
   {
     "filename": "uniques.json",
-    "raw_size": 171109,
-    "pruned_size": 54736,
-    "reduction_pct": 68,
+    "raw_size": 197402,
+    "pruned_size": 63041,
+    "reduction_pct": 68.1,
     "pruned": true,
-    "sha256": "e9feec4bdcb43116cf93b83bf0b7c9f9dcf7e2553f418529928277c6b382e366"
+    "sha256": "3a6620cc96c05d13dbefd3c0b299d29f027d9c3ad443215133371513ac4fe477"
   }
 ]
